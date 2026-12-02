@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0E1645">
 <title>Der Content-Schlüssel – Dein Ideenvorrat für Instagram | Denise Wahl</title>
-<meta name="description" content="Für Networkerinnen: Dein persönlicher Ideenvorrat für Instagram. Ohne ständig Produkte zu zeigen oder dein Privatleben auszubreiten. Einmalig 54 €.">
+<meta name="description" content="Für Networkerinnen: Erstelle in rund 2 Stunden deinen persönlichen Vorrat an Content-Ideen für Instagram. Ohne ständig Produkte zu zeigen. Einmalig 54 €.">
 <link rel="canonical" href="https://denise-wahl.github.io/content-schluessel.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://denise-wahl.github.io/content-schluessel.html">
-<meta property="og:title" content="Der Content-Schlüssel – Dein Leben steckt voller Geschichten">
-<meta property="og:description" content="Für Networkerinnen: Dein persönlicher Ideenvorrat für Instagram. Ohne ständig Produkte zu zeigen oder dein Privatleben auszubreiten. Einmalig 54 €.">
+<meta property="og:title" content="Der Content-Schlüssel – Dein Leben steckt voller Geschichten. Mach daraus deinen Content.">
+<meta property="og:description" content="Für Networkerinnen: Erstelle in rund 2 Stunden deinen persönlichen Vorrat an Content-Ideen für Instagram. Ohne ständig Produkte zu zeigen. Einmalig 54 €.">
 <meta property="og:image" content="https://denise-wahl.github.io/cs-share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -45,15 +45,16 @@ b{font-weight:600}
 
 /* 1 Hero: Handy zuerst, Bild oben, Text darunter auf Navy */
 .hero{position:relative;color:#fff;background:var(--navy);overflow:hidden}
-.hero .bg{position:relative;height:50vh;height:50svh;min-height:310px;overflow:hidden}
+.hero .bg{position:relative;height:42vh;height:42svh;min-height:280px;overflow:hidden}
 .hero .bg picture{position:absolute;left:0;right:0;top:-6%;height:112%;display:block;will-change:transform}
 .hero .bg img{object-position:72% 40%}
 .hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,22,69,.45) 0%,rgba(14,22,69,0) 16%,rgba(14,22,69,0) 52%,rgba(14,22,69,.55) 78%,var(--navy) 100%)}
 .hero .top{position:relative;z-index:3;background:var(--navy);padding-bottom:14px !important;text-align:center;padding:calc(18px + env(safe-area-inset-top)) 20px 0;margin:0;font:500 12px/1 Poppins,Arial,sans-serif;letter-spacing:.55em;text-indent:.55em;color:var(--gold);text-shadow:0 1px 8px rgba(14,22,69,.5)}
 .hero .txt{position:relative;z-index:2;margin-top:-96px;padding:0 24px 48px;max-width:1180px;margin-left:auto;margin-right:auto}
 .hero .kicker{color:var(--gold)}
-.hero h1{font-size:clamp(42px,11.6vw,100px);line-height:1.02;margin:14px 0 16px;max-width:9.5em}
-.hero .sub{font:italic 400 clamp(20px,5.4vw,30px)/1.35 'Playfair Display',Georgia,serif;max-width:22em}
+.hero h1 em{display:block;margin-top:.12em}
+.hero h1{font-size:clamp(36px,9.8vw,88px);line-height:1.05;margin:14px 0 16px;max-width:9.5em}
+.hero .sub{font:italic 400 clamp(18px,4.9vw,25px)/1.4 'Playfair Display',Georgia,serif;max-width:22em}
 .hero .desc{margin-top:12px;font-size:15px;line-height:1.65;color:rgba(255,255,255,.85);max-width:30em}
 .hero .btn{margin-top:24px}
 .hero .small{color:#fff}
@@ -71,6 +72,69 @@ b{font-weight:600}
 .stm.light{color:var(--navy)}
 .stm .u{background:linear-gradient(transparent 64%,rgba(245,217,122,.85) 64%,rgba(245,217,122,.85) 92%,transparent 92%);font-style:normal}
 .line{display:block;width:56px;border-top:2px solid var(--gold);margin-bottom:22px}
+/* Anwendungsfälle */
+.cases{list-style:none;margin:56px 0 0;padding:0;display:grid;gap:0}
+.cases li{padding:24px 0;border-top:1px solid rgba(245,217,122,.3)}
+.cases h3{font:italic 400 clamp(22px,5.8vw,30px)/1.3 'Playfair Display',Georgia,serif;color:#fff}
+.cases p{margin-top:8px;font-size:16px;color:rgba(255,255,255,.82);max-width:34em}
+.cases p b{color:var(--gold);font-weight:500}
+/* Nutzen */
+.gain{list-style:none;margin:56px 0 0;padding:0;display:grid;gap:0;counter-reset:g}
+.gain li{counter-increment:g;display:grid;grid-template-columns:54px 1fr;gap:12px;padding:20px 0;border-top:1px solid var(--line);font:400 clamp(19px,5vw,24px)/1.4 'Playfair Display',Georgia,serif}
+.gain li:before{content:counter(g,decimal-leading-zero);font:italic 400 20px/1.6 'Playfair Display',Georgia,serif;border-bottom:2px solid var(--gold);align-self:start}
+.gainh{margin-top:90px;font-size:clamp(30px,8vw,52px);line-height:1.1;max-width:14em}
+/* Echtes Beispiel */
+.real{display:grid;gap:26px;margin-top:0;align-items:center}
+.reelw{margin:0 auto;max-width:300px;width:100%}
+.reelw figcaption{font:500 11px Poppins,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px;text-align:center}
+.reel{border-radius:26px;background:#0b0f2c;padding:6px}
+.reel img{border-radius:20px;height:auto;aspect-ratio:700/1153}
+.reel .in{height:100%;border-radius:20px;background:linear-gradient(160deg,#1c2768,var(--navy));display:flex;flex-direction:column;justify-content:center;padding:26px 20px;color:#fff;text-align:center}
+.reel .in b{display:block;font:500 10.5px Poppins,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.reel .in p{font:italic 400 clamp(19px,5vw,23px)/1.35 'Playfair Display',Georgia,serif}
+.reel .in small{margin-top:18px;font-size:11px;opacity:.6}
+.real .copy .kicker{color:var(--navy)}
+.real h3{font-size:clamp(28px,7.4vw,46px);line-height:1.1;margin-top:12px}
+.real .copy p{margin-top:14px;font-size:16px;max-width:30em}
+.tbc{display:inline-block;font:600 10px/1.4 Poppins,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#ffe9a8;color:var(--navy);padding:2px 7px;border-radius:2px;margin-left:6px;vertical-align:middle}
+/* Fünf Ideen */
+.five{margin-top:70px}
+.five h3{font-size:clamp(28px,7.4vw,46px);line-height:1.1}
+.five .lbl{margin-top:10px;font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+.five ol{list-style:none;margin:26px 0 0;padding:0}
+.five li{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:16px 0;border-top:1px solid var(--line)}
+.five li:last-child{border-bottom:1px solid var(--line)}
+.five .n{font:italic 400 28px/1 'Playfair Display',Georgia,serif;color:var(--navy);border-bottom:2px solid var(--gold);align-self:start;padding-bottom:4px}
+.five b{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.five q{display:block;margin-top:4px;quotes:"„" "“";font:italic 400 clamp(18px,4.8vw,22px)/1.4 'Playfair Display',Georgia,serif}
+.five-stm{margin-top:56px}
+/* neu */
+.lbl5{margin-top:12px;font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+.tags{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.tags li{font:italic 400 clamp(17px,4.6vw,20px)/1.2 'Playfair Display',Georgia,serif;padding:10px 16px;border:1px solid var(--navy);border-radius:2px}
+.tags li:nth-child(odd){background:var(--navy);color:var(--gold);border-color:var(--navy)}
+.mstage{margin-top:50px}
+.mstage .laptop .scr{background:#05081f}
+.mstage .note{color:rgba(255,255,255,.7)}
+details.course{margin-top:18px;border:1px solid rgba(245,217,122,.4);padding:0 18px}
+details.course summary{color:var(--gold)}
+details.course ol{margin:0 0 16px;padding-left:22px;color:rgba(255,255,255,.85);font-size:15px}
+details.course li{padding:4px 0}
+/* Lektionen */
+.lessons{list-style:none;margin:60px 0 0;padding:0}
+.lessons h3{font-size:clamp(26px,7vw,40px);line-height:1.15;margin-bottom:20px}
+.lessons ol{list-style:none;margin:0;padding:0}
+.lessons li{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-top:1px solid rgba(255,255,255,.14)}
+.lessons li span{font:italic 400 26px/1.1 'Playfair Display',Georgia,serif;color:var(--gold)}
+.lessons li b{display:block;font:500 17px/1.4 'Playfair Display',Georgia,serif}
+.lessons li i{display:block;font-style:normal;font-size:15px;color:rgba(255,255,255,.8);margin-top:3px}
+.lessons li i:before{content:"→ ";color:var(--gold)}
+/* Schluss */
+.close{position:relative;background:var(--navy);color:#fff;padding:100px 0 90px;text-align:center;border-top:1px solid rgba(245,217,122,.25)}
+.close h2{font-size:clamp(36px,9.6vw,80px);line-height:1.05;max-width:12em;margin:0 auto}
+.close p.t{max-width:30em;margin:26px auto 0;font-size:17px;line-height:1.8;color:rgba(255,255,255,.86)}
+.close .big{margin:34px auto 0;font:italic 400 clamp(22px,6vw,34px)/1.35 'Playfair Display',Georgia,serif;color:var(--gold);max-width:18em}
+.close .btn{margin-top:34px;width:100%;max-width:420px}
 /* 3 Produkt */
 .prod{background:var(--cream);position:relative;padding:84px 0 90px;border-radius:28px 28px 0 0;margin-top:-28px}
 .prod h2{font-size:clamp(36px,9.6vw,78px);line-height:1.04;max-width:10em}
@@ -145,6 +209,9 @@ b{font-weight:600}
 .me .row{display:grid;gap:28px;margin-top:44px;align-items:end}
 .me .t p{font-size:16.5px;max-width:30em}
 .me .t p+p{margin-top:12px}
+.me .orig{font-size:clamp(24px,6.4vw,34px);line-height:1.2;margin-bottom:16px}
+.me .hl{background:linear-gradient(transparent 62%,rgba(245,217,122,.8) 62%,rgba(245,217,122,.8) 94%,transparent 94%);font-weight:500}
+.me .belief{margin-top:20px !important;font:italic 400 clamp(20px,5.4vw,26px)/1.4 'Playfair Display',Georgia,serif}
 .me .sig{margin-top:22px;font:500 22px 'Playfair Display',Georgia,serif}
 .me .sig span{display:block;font:400 13px Poppins,Arial,sans-serif;opacity:.7;margin-top:2px}
 .me .ph{aspect-ratio:4/5;position:relative;max-width:440px;width:calc(100% - 16px);margin:0 auto 16px;order:-1}
@@ -198,13 +265,13 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offs
   .hero .bg{position:absolute;inset:0;height:auto;min-height:0}
   .hero .bg img{object-position:75% 45%}
   .hero .bg:after{background:linear-gradient(90deg,rgba(14,22,69,.82) 0%,rgba(14,22,69,.5) 34%,rgba(14,22,69,0) 60%),linear-gradient(180deg,rgba(14,22,69,.4) 0%,rgba(14,22,69,0) 18%,rgba(14,22,69,0) 70%,var(--navy) 100%)}
-  .hero .txt{margin-top:0;width:100%;padding:140px 24px 80px}
+  .hero .txt{margin-top:0;width:100%;padding:110px 24px 72px}
   .hero .txt>*{max-width:540px}
-  .hero h1{font-size:clamp(56px,5.6vw,84px)}
+  .hero h1{font-size:clamp(46px,4.5vw,68px)}
   .hero .top{position:absolute;top:0;left:0;right:0;background:none}
   .pair{max-width:520px;margin-left:auto}
   .ask{padding:120px 0 140px}
-  .ask .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:end}
+  .ask .wrap{display:block}
   .ask .body{margin:0}
   .prod{padding:130px 0;border-radius:40px 40px 0 0}
   .stage{margin:70px 0 0 6%}
@@ -215,9 +282,19 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offs
   .steps li{grid-template-columns:220px 1fr;padding:40px 0}
   .steps .s1{margin-left:8%} .steps .s2{margin-left:16%}
   .me{padding-top:140px}
-  .me .row{grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  .me .row{grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}
+  .me .ph{position:sticky;top:60px}
   .me .ph{order:2}
   .offer{padding:140px 0 120px}
+  .cases{grid-template-columns:repeat(3,1fr);gap:40px}
+  .gain{grid-template-columns:1fr 1fr;column-gap:56px}
+  .real{grid-template-columns:.9fr 1.1fr;gap:80px}
+  .real .reelw{margin:0}
+  .five{display:grid;grid-template-columns:.8fr 1.2fr;column-gap:72px;margin-top:100px}
+  .five ol{margin-top:0}
+  .five-stm{grid-column:1/-1}
+  .lessons{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;margin-top:110px}
+  .close{padding:150px 0 130px}
   .offer .grid{grid-template-columns:1fr 1fr;gap:90px;align-items:start}
   .bar{display:none} body{padding-bottom:0}
 }
@@ -234,9 +311,9 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offs
 <div class="bg"><picture data-speed=".12"><source media="(max-width:859px)" srcset="cs-hero-mobil.jpg"><img src="cs-hero.jpg" alt="Frau in heller Leinenbluse sitzt bei Sonnenuntergang über dem Meer" fetchpriority="high"></picture></div>
 <div class="txt">
 <p class="kicker">Der Content-Schlüssel · Für Networkerinnen</p>
-<h1>Dein Leben steckt voller <em class="g">Geschichten.</em></h1>
-<p class="sub">Mach daraus Content, der Menschen neugierig auf dich und dein Business macht.</p>
-<p class="desc">Dein persönlicher Ideenvorrat für Instagram. Ohne ständig Produkte zu zeigen oder dein Privatleben auszubreiten.</p>
+<h1>Dein Leben steckt voller Geschichten. <em class="g">Mach daraus deinen Content.</em></h1>
+<p class="sub">Erstelle dir mit der Story-Magnet-Methode in rund 2 Stunden deinen persönlichen Vorrat an Content-Ideen, mit denen du Menschen neugierig auf dich und dein Business machst.</p>
+<p class="desc">Ohne ständig Produkte zu zeigen, stundenlang nach Ideen zu suchen oder dein Privatleben auszubreiten.</p>
 <a class="btn" href="https://alfima.com/denisewahl/der-content-schlussel/purchase">Jetzt für 54 € starten</a>
 <p class="small">Einmalige Zahlung · Sofortiger Zugang · Dein eigenes Tempo</p>
 </div>
@@ -245,41 +322,36 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offs
 <section class="ask"><div class="wrap">
 <div class="rv"><q>Hm, was soll ich jetzt schon wieder posten?</q>
 <p class="ans">Diese Frage kannst du dir bald schenken.</p></div>
-<div class="body rv">
-<p>Du liebst deine Produkte und möchtest regelmäßig sichtbar sein. Nur was erzählst du, ohne dass jede Story nach Werbung klingt?</p>
-<p>Die gute Nachricht: Sie stecken in deinem ganz normalen Alltag, zwischen Schulweg, Kaffee und Kundengespräch.</p>
 </div>
-</div>
-<div class="wrap" style="margin-top:70px"><span class="line rv"></span><p class="stm dark rv">Die Geschichten dafür hast du <span style="color:#fff">längst.</span></p></div>
+<div class="wrap"><ul class="cases">
+<li class="rv"><h3>Wenn du deine Produkte liebst, aber nicht schon wieder ein Produktfoto posten magst …</h3><p>… findest du Themen, über die dich Menschen <b>von einer ganz anderen Seite</b> kennenlernen. Mit allem, was dich ausmacht.</p></li>
+<li class="rv"><h3>Wenn du Instagram öffnest, kurz durchscrollst und die App wieder zumachst …</h3><p>… schaust du künftig in deinen eigenen Ideenvorrat, <b>weißt in wenigen Minuten, was du heute erzählst,</b> und hast mehr Zeit für deine Kundinnen.</p></li>
+<li class="rv"><h3>Wenn ChatGPT dir Ideen ausspuckt, die nach jeder anderen klingen …</h3><p>… entstehen deine Inhalte aus deinen eigenen Erlebnissen und <b>in deinen Worten.</b> Die KI hilft dir nur beim Sortieren.</p></li>
+</ul></div>
 </section>
 
 <section class="prod"><div class="wrap">
-<p class="kicker rv" style="color:var(--navy)">Der Minikurs</p>
-<h2 class="rv">Du hast mehr zu erzählen, als du <em>denkst.</em></h2>
-<p class="intro rv">Kurze Videolektionen und zwei KI-Werkzeuge führen dich Schritt für Schritt zu deinen eigenen Themen und Geschichten.</p>
-<div class="stage rv">
-<div class="laptop"><div class="scr"><img src="cs-mockup-laptop.jpg" alt="Echte Seiten aus dem KI-Werkzeug „Dein persönlicher Content-Fundus“" loading="lazy"></div><div class="base"></div></div>
-<div class="phone"><div class="scr"><img src="cs-mockup-phone.jpg" alt="Anleitung „So nutzt du deinen Content-Fundus“ auf dem Smartphone" loading="lazy"></div></div>
-<p class="note">Echte Seiten aus deinem KI-Werkzeug „Dein persönlicher Content-Fundus“</p>
+<div class="real">
+<figure class="reelw rv"><figcaption>Echtes Reel · @denise_inspires</figcaption><div class="reel"><img src="cs-friseur.jpg" alt="Denise beim Friseur mit dem Text: Während andere beim Friseur die Bunte lesen, entstehen bei mir die nächsten fünf Content-Ideen." loading="lazy" width="700" height="1153"></div></figure>
+<div class="copy rv"><p class="kicker">So sieht das im echten Leben aus</p>
+<h3>Ein Friseurbesuch. <em>Fünf Content-Ideen.</em></h3>
+<p class="lbl5">Mögliche Themen aus diesem einen Moment</p>
+<ul class="tags"><li>Content-Erstellung</li><li>Selbstbestimmung</li><li>Kundenbindung</li><li>Selbstfürsorge</li><li>Verkauf &amp; Beratung</li></ul>
+</div>
 </div>
 
 <div class="ex">
 <div class="copy rv">
-<p class="kicker">Ein Beispiel</p>
+<p class="kicker">Noch ein Beispiel zum Ausprobieren</p>
 <h3>Aus „Matcha mit den Mädels“ wird eine Story, die zum <em>Antworten</em> einlädt.</h3>
 <p>Gleicher Moment, ganz andere Wirkung. Der Unterschied ist ein einziger persönlicher Gedanke.</p>
-<ul>
-<li><b>persönlich</b> Man erfährt, was dir wichtig ist.</li>
-<li><b>relevant</b> Viele Frauen kennen das schlechte Gewissen bei einer Pause.</li>
-<li><b>Gesprächsanlass</b> Die Frage lädt ein, dir zu antworten.</li>
-</ul>
 </div>
 <div class="pair rv">
 <figure><figcaption>Vorher</figcaption><div class="st before"><div class="in"><img src="cs-matcha.jpg" alt="Drei Matcha-Getränke beim Anstoßen" loading="lazy"><div class="bars"></div><p class="t"><span>Matcha trinken mit den Mädels.</span></p></div></div></figure>
 <figure><figcaption>Nachher <span>Beispiel</span></figcaption><div class="st after"><div class="in"><img src="cs-matcha.jpg" alt="" loading="lazy"><div class="bars"></div><p class="t"><span>Früher hatte ich bei so einer Pause sofort ein schlechtes Gewissen. Heute weiß ich: Genau diese Stunde gibt mir Kraft für die ganze Woche, auch für mein Business.</span></p><div class="q">Wann hast du dir zuletzt so eine Pause gegönnt?<small>Antworten …</small></div></div></div></figure>
 </div>
 </div>
-<p class="stm light rv" style="margin-top:80px">Du musst nichts Besonderes erleben. <span class="u">Ein persönlicher Gedanke reicht.</span></p>
+<p class="stm light rv five-stm">Du musst nicht jeden Tag etwas Spannendes erleben. <span class="u">Du darfst lernen, das Spannende in deinem Alltag zu entdecken.</span></p>
 <div class="go rv"><a class="btn" href="https://alfima.com/denisewahl/der-content-schlussel/purchase">Jetzt für 54 € starten</a></div>
 </div></section>
 
@@ -289,10 +361,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offs
 <div class="space"></div>
 <div class="panel"><div class="wrap">
 <h2 class="rv">Stell dir vor, du öffnest Instagram und <em class="g">weißt einfach</em>, was du heute erzählen möchtest.</h2>
-<div class="lead rv">
-<p>Kein Scrollen durch fremde Profile, kein Grübeln, welches Produkt du heute zeigen könntest. Du schaust in deinen eigenen Vorrat an Geschichten und Ideen und legst los.</p>
-<p>Menschen lernen dich kennen, werden neugierig und kommen von sich aus auf dich zu.</p>
-</div>
+<div class="lead rv"><p>Menschen lernen dich kennen, werden neugierig auf dein Business und haben einen natürlichen Anlass, mit dir ins Gespräch zu kommen.</p></div>
 <p class="big rv">Plötzlich fühlt sich Sichtbarkeit <em style="color:#fff">leicht</em> an.</p>
 </div></div>
 </div>
@@ -300,26 +369,37 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offs
 
 <section class="method"><div class="wrap">
 <p class="kicker rv">Die Story-Magnet-Methode</p>
-<h2 class="rv">Von <em>„Was soll ich posten?“</em> zu <em class="g">„Ich weiß genau, was ich erzählen möchte.“</em></h2>
 <p class="sub rv">In 3 Phasen zu deinem persönlichen Content-Fundus.</p>
 <ol class="steps"><li class="rv s0"><span class="n">01</span><div><h3>Entdecke deine Themen</h3><p>In einem persönlichen KI-Interview findest du heraus, welche Geschichten, Erfahrungen und Themen in deinem Leben stecken.</p></div></li><li class="rv s1"><span class="n">02</span><div><h3>Fülle deinen Ideenvorrat</h3><p>Daraus entstehen 12 persönliche Content-Ideen und 3 ausgearbeitete Geschichten, die zu dir und deinem Business passen.</p></div></li><li class="rv s2"><span class="n">03</span><div><h3>Mach daraus deinen Content</h3><p>Du erstellst deine erste fertige Instagram-Geschichte mit Einstieg und Sprechtext, die du direkt ausprobieren kannst.</p></div></li></ol>
+<div class="mstage">
+<div class="stage rv">
+<div class="laptop"><div class="scr"><img src="cs-mockup-laptop.jpg" alt="Echte Seiten aus dem KI-Werkzeug „Dein persönlicher Content-Fundus“" loading="lazy"></div><div class="base"></div></div>
+<div class="phone"><div class="scr"><img src="cs-mockup-phone.jpg" alt="Anleitung „So nutzt du deinen Content-Fundus“ auf dem Smartphone" loading="lazy"></div></div>
+<p class="note">Echte Seiten aus deinem KI-Werkzeug „Dein persönlicher Content-Fundus“</p>
+</div>
+</div>
 <p class="quote rv">Denn schließlich sollen deine Followerinnen <em class="g">dich</em> kennenlernen und nicht ChatGPT!</p>
 </div></section>
 
 <section class="me"><div class="wrap">
 <p class="kicker rv">Die Frau hinter dem Content-Schlüssel</p>
 <h2 class="rv mh">Ich möchte, dass du im Network <em>deinen eigenen Weg</em> findest.</h2>
-<blockquote class="rv">Du musst nicht ständig über Produkte sprechen, damit Menschen <em>neugierig auf dich</em> werden.</blockquote>
 <div class="row">
 <div class="t rv">
-<p>Ich bin selbst Networkerin und begleite als Mentorin Frauen im Empfehlungsbusiness. Ich kenne das Gefühl, vor dem Handy zu sitzen und nicht zu wissen, was ich zeigen soll.</p>
-<p>Leichter wurde es, als ich meinen eigenen Weg gefunden habe. Genau dabei unterstütze ich dich: mit deinen Erfahrungen, deinen Gedanken und deiner Art zu erzählen.</p>
+<p>Ich erinnere mich noch gut an einen Storytelling-Workshop, bei dem mir plötzlich etwas bewusst wurde: <span class="hl">Jede Frau hat jeden einzelnen Tag eine Geschichte zu erzählen.</span></p>
+<p>Und ich dachte mir: Warum nutzen wir das eigentlich so wenig im Network Marketing?</p>
+<p>Wir haben so viele eigene Erfahrungen, Interessen, Gedanken und Meinungen. Trotzdem posten wir häufig dieselben Produktbilder wie Tausende andere Networkerinnen.</p>
+<p>Und dann gibt es da noch diese ganzen KI-generierten Texte, bei denen ich mittlerweile nach den ersten zwei Sätzen denke: Ah, hallo ChatGPT! 😂</p>
+<p>Darauf hatte ich einfach keine Lust mehr.</p>
+<p>Ich wollte einen Weg finden, KI so zu nutzen, dass sie mir dabei hilft, meine eigenen Geschichten zu entdecken und daraus Content zu entwickeln, der sich wirklich nach mir anhört.</p>
+<p>Denn ich kann von meinem Friseurbesuch, einem Gespräch mit einer Freundin oder einer Situation mit meinen Kindern erzählen und daraus eine natürliche Verbindung zu meinem Business herstellen.</p>
+<p>Genau aus dieser Idee heraus ist die Story-Magnet-Methode entstanden.</p>
+<p class="belief">Denn ich bin überzeugt, dass deine Persönlichkeit einer deiner größten Vorteile im Network Marketing ist.</p>
 <p class="sig">Denise Wahl<span>Mentorin für Networkerinnen</span></p>
 </div>
 <div class="ph rv"><img src="cs-denise.jpg" alt="Denise Wahl, Mentorin für Networkerinnen, im cremefarbenen Pullover" loading="lazy" width="900" height="1125"></div>
 </div>
 </div>
-<div class="motto"><p class="rv">Dein Network. <span>Auf deine Art.</span></p></div>
 </section>
 
 <section class="offer" id="angebot"><div class="wrap">
@@ -327,17 +407,29 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offs
 <div class="rv">
 <p class="kicker" style="color:var(--gold)">Der Content-Schlüssel</p>
 <h2 style="margin-top:14px">Dein eigener Ideenvorrat, der <em>mit dir und deinem Business wächst.</em></h2>
-<p class="lead">Alles, was du brauchst, um deine Geschichten zu finden und direkt loszulegen.</p>
-<p class="worth">Einmal investiert, <em>immer wieder genutzt:</em> Dein Ideenvorrat bleibt dir.</p>
 </div>
 <div class="rv">
 <ul class="inc"><li>5 persönliche Videolektionen</li><li>2 wiederverwendbare KI-Werkzeuge</li><li>3 persönliche Themen für Instagram</li><li>12 individuelle Content-Ideen</li><li>3 ausgearbeitete Geschichten</li><li>1 fertige Instagram-Geschichte mit Sprechtext</li><li>Einen persönlichen, jederzeit erweiterbaren Ideenvorrat</li></ul>
+<details class="course"><summary>Kursübersicht: die 5 Videolektionen</summary><ol>
+<li>Du hast mehr zu erzählen, als du denkst</li>
+<li>Deine Geschichten sind dein Content</li>
+<li>Dein Content-DNA-Kompass mit KI</li>
+<li>Aus deinen Geschichten werden Content-Ideen</li>
+<li>Jetzt bist du dran!</li>
+</ol></details>
 <div class="price"><span>Einmalig</span><span class="p">54 €</span></div>
-<p style="margin-top:6px;color:rgba(255,255,255,.8)">Sofortiger Zugang. In deinem eigenen Tempo.</p>
+<p style="margin-top:6px;color:rgba(255,255,255,.8)">Sofortiger Zugang. Rund 2 Stunden, in deinem eigenen Tempo.</p>
 <a class="btn" href="https://alfima.com/denisewahl/der-content-schlussel/purchase">Jetzt meinen Content-Schlüssel sichern</a>
 </div>
 </div>
-<div class="faq rv"><h3>Noch eine Frage im Kopf? Hier sind die Antworten.</h3><details><summary>Brauche ich Erfahrung mit ChatGPT oder Claude?</summary><p>Nein. In kurzen Videos zeige ich dir Schritt für Schritt, wie du die zwei fertigen KI-Werkzeuge nutzt. Kopieren und Einfügen reicht.</p></details><details><summary>Muss ich dann mein Privatleben zeigen?</summary><p>Nein. Du entscheidest selbst, welche Erfahrungen du teilst und was privat bleibt.</p></details><details><summary>Funktioniert das für mein Produkt und meine Firma?</summary><p>Ja. Der Content-Schlüssel setzt bei deinen eigenen Erfahrungen an, die gehören dir, egal welches Business du führst.</p></details><details><summary>Wie bekomme ich Zugang?</summary><p>Direkt nach dem Kauf. Du arbeitest in deinem eigenen Tempo, wann und wo es dir passt.</p></details></div>
+<div class="faq rv"><h3>Noch eine Frage im Kopf? Hier sind die Antworten.</h3><details><summary>Brauche ich Erfahrung mit ChatGPT oder Claude?</summary><p>Nein. In kurzen Videos zeige ich dir Schritt für Schritt, wie du die zwei fertigen KI-Werkzeuge nutzt. Kopieren und Einfügen reicht.</p></details><details><summary>Muss ich dann mein Privatleben zeigen?</summary><p>Nein. Du entscheidest selbst, welche Erfahrungen du teilst und was privat bleibt.</p></details><details><summary>Funktioniert das für mein Produkt und meine Firma?</summary><p>Ja. Der Content-Schlüssel setzt bei deinen eigenen Erfahrungen an, die gehören dir, egal welches Business du führst.</p></details><details><summary>Wie viel Zeit sollte ich einplanen?</summary><p>Rechne mit rund 2 Stunden, inklusive der praktischen Umsetzung. Du kannst alles am Stück machen oder dir die Lektionen einteilen.</p></details><details><summary>Wie bekomme ich Zugang?</summary><p>Direkt nach dem Kauf. Du arbeitest in deinem eigenen Tempo, wann und wo es dir passt.</p></details></div>
+</div></section>
+
+<section class="close"><div class="wrap">
+<h2 class="rv">Deine Geschichten <em class="g">warten schon</em> auf dich.</h2>
+<p class="t rv">Niemand kennt sie so gut wie du. Du entscheidest, wann du anfängst und wie du dein Business zeigst.</p>
+<p class="big rv">Dein Network. <em style="color:#fff">Auf deine Art.</em></p>
+<a class="btn rv" href="https://alfima.com/denisewahl/der-content-schlussel/purchase">Jetzt für 54 € starten</a>
 </div></section>
 
 <footer>
@@ -356,7 +448,7 @@ if('IntersectionObserver' in window){
   rv.forEach(el=>io.observe(el));
   const bar=document.getElementById('bar');const vis=new Set();
   const bo=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));const on=vis.size===0;bar.classList.toggle('on',on);bar.setAttribute('aria-hidden',on?'false':'true');bar.querySelector('a').tabIndex=on?0:-1;});
-  [document.getElementById('top'),document.getElementById('angebot'),document.querySelector('footer')].forEach(el=>bo.observe(el));
+  [document.getElementById('top'),document.getElementById('angebot'),document.querySelector('.close'),document.querySelector('footer')].forEach(el=>bo.observe(el));
 }else{rv.forEach(el=>el.classList.add('in'));}
 if(!reduce){
   const px=[...document.querySelectorAll('[data-speed]')];let tick=false;
