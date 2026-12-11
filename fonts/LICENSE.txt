@@ -1,0 +1,17 @@
+Font Licenses
+=============
+
+Playfair Display — SIL Open Font License 1.1
+https://github.com/googlefonts/Playfair/blob/main/OFL.txt
+
+Poppins — SIL Open Font License 1.1
+https://github.com/itfoundry/poppins/blob/master/OFL.txt
+
+Cormorant Garamond — SIL Open Font License 1.1
+https://github.com/CatharsisFonts/Cormorant/blob/master/LICENSE.txt
+
+Inter — SIL Open Font License 1.1
+https://github.com/rsms/inter/blob/master/LICENSE.txt
+
+All fonts are self-hosted in the /fonts/ directory.
+No connection to Google Fonts is established at page load.
