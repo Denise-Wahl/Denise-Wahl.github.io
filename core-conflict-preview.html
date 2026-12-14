@@ -38,13 +38,14 @@ b{font-weight:600}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
 .js .rv.in{opacity:1;transform:none}
-.hero{position:relative;color:#fff;background:var(--navy);overflow:hidden}
-.hero .bg{position:relative;height:42vh;height:42svh;min-height:280px;overflow:hidden}
-.hero .bg picture{position:absolute;left:0;right:0;top:-6%;height:112%;display:block;will-change:transform}
-.hero .bg img{object-position:65% 38%}
-.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,22,69,.35) 0%,rgba(14,22,69,0) 20%,rgba(14,22,69,0) 58%,rgba(14,22,69,.5) 82%,var(--navy) 100%)}
-.hero .top{position:relative;z-index:3;background:var(--navy);padding-bottom:14px !important;text-align:center;padding:calc(18px + env(safe-area-inset-top)) 20px 0;margin:0;font:500 12px/1 Poppins,Arial,sans-serif;letter-spacing:.55em;text-indent:.55em;color:var(--gold);text-shadow:0 1px 8px rgba(14,22,69,.5)}
-.hero .txt{position:relative;z-index:2;margin-top:-96px;padding:0 24px 48px;max-width:1180px;margin-left:auto;margin-right:auto}
+/* HERO – mobile-first, Grid auf Desktop */
+.hero{position:relative;color:#fff;background:var(--navy)}
+.hero .top{text-align:center;padding:calc(14px + env(safe-area-inset-top)) 20px 12px;margin:0;font:500 12px/1 Poppins,Arial,sans-serif;letter-spacing:.55em;text-indent:.55em;color:var(--gold)}
+.hero .bg{position:relative;height:46vh;height:46svh;overflow:hidden}
+.hero .bg picture{position:absolute;inset:0;display:block;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:62% 28%}
+.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 42%,rgba(14,22,69,.72) 74%,var(--navy) 100%)}
+.hero .txt{padding:28px 24px 52px}
 .hero .kicker{color:var(--gold)}
 .hero h1{font-size:clamp(28px,7.6vw,62px);line-height:1.08;margin:14px 0 0;max-width:11em;font-weight:500;color:#fff}
 .hero .subhl{font:italic 400 clamp(21px,5.6vw,46px)/1.15 'Playfair Display',Georgia,serif;color:var(--gold);margin:10px 0 0;max-width:12em}
@@ -136,15 +137,16 @@ body{padding-bottom:72px}
 body{padding-top:40px}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 @media(min-width:860px){
-  .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end}
-  .hero .bg{position:absolute;inset:0;height:auto;min-height:0}
-  .hero .bg img{object-position:62% 42%}
-  .hero .bg:after{background:linear-gradient(90deg,rgba(14,22,69,.92) 0%,rgba(14,22,69,.75) 30%,rgba(14,22,69,.28) 54%,rgba(14,22,69,0) 68%),linear-gradient(180deg,rgba(14,22,69,.3) 0%,rgba(14,22,69,0) 14%,rgba(14,22,69,0) 70%,rgba(14,22,69,.55) 100%)}
-  .hero .txt{margin-top:0;width:100%;padding:88px 24px 56px}
-  .hero .txt>*{max-width:52%}
+  /* HERO – 2-column Grid: Text links · Bild rechts */
+  .hero{display:grid;grid-template-columns:52% 48%;grid-template-areas:"txt img";min-height:100vh;min-height:100svh}
+  .hero .top{position:absolute;top:0;left:0;right:0;z-index:10;background:none;padding:calc(16px + env(safe-area-inset-top)) 20px 0}
+  .hero .bg{grid-area:img;position:relative;overflow:hidden}
+  .hero .bg picture{position:absolute;inset:0;display:block;will-change:transform}
+  .hero .bg img{width:100%;height:100%;object-fit:cover;object-position:48% 20%}
+  .hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy) 0%,rgba(14,22,69,.4) 24%,transparent 50%)}
+  .hero .txt{grid-area:txt;display:flex;flex-direction:column;justify-content:center;padding:calc(72px + env(safe-area-inset-top)) 60px 56px 5%;position:relative;z-index:2}
   .hero h1{font-size:clamp(34px,3.8vw,54px)}
   .hero .subhl{font-size:clamp(26px,2.85vw,41px)}
-  .hero .top{position:absolute;top:0;left:0;right:0;background:none}
   .ask{padding:120px 0 140px}
   .future .panel{padding:200px 0 140px}
   .method{padding:140px 0}
