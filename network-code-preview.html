@@ -66,7 +66,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 .next .body p+p{margin-top:14px}
 .next .btn{margin-top:30px;width:100%;max-width:540px}
 .next .info{margin-top:12px;font-size:13px;opacity:.75}
-.tbc{display:inline-block;margin-top:10px;font:600 10px/1.4 Poppins,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#ffe9a8;color:var(--navy);padding:2px 7px;border-radius:2px}
 
 /* 5 MARKENMOTTO */
 .motto{background:var(--cream);text-align:center;padding:56px var(--pad) 80px}
@@ -150,10 +149,8 @@ footer nav a{color:var(--cream);text-decoration:none;margin:0 8px;border-bottom:
 <p>Vielleicht hast du beim Anschauen des Trainings schon die eine oder andere Idee bekommen, was du in deinem Business verändern möchtest.</p>
 <p>Du möchtest regelmäßig neue Kundinnen gewinnen, dir ein Team aufbauen und endlich erleben, dass sich deine Arbeit auch finanziell auszahlt. Damit du dir nach und nach mehr Freiheiten im Leben ermöglichen kannst.</p>
 <p>In einem persönlichen Kennenlerngespräch schauen wir gemeinsam, wo du gerade stehst, was du dir wünschst und wie ich dich auf deinem Weg unterstützen kann.</p>
-<!-- TODO: Alfima-Terminbuchungslink in href eintragen, sobald er vorliegt; danach .tbc-Hinweis entfernen. -->
-<a class="btn" id="booking" href="#" aria-disabled="true">Jetzt mein kostenfreies Kennenlerngespräch buchen</a>
+<a class="btn" id="booking" href="https://alfima.com/denisewahl/dein-network-dein-nachster-schritt-personliches-kennenlerngesprach">Jetzt mein kostenfreies Kennenlerngespräch buchen</a>
 <p class="info">30 Minuten · Persönlich · Unverbindlich</p>
-<p class="tbc">Vorschau: Buchungslink folgt</p>
 </div>
 </div></section>
 
@@ -176,10 +173,6 @@ if('IntersectionObserver' in window&&!reduce){
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
   rv.forEach(el=>io.observe(el));
 }else{rv.forEach(el=>el.classList.add('in'));}
-
-/* Buchungsbutton: bis der Alfima-Link eingetragen ist, passiert beim Klick nichts */
-const booking=document.getElementById('booking');
-booking.addEventListener('click',e=>{if(booking.getAttribute('href')==='#')e.preventDefault();});
 
 /* YouTube Zwei-Klick-Lösung – Zustimmung gilt nur für diesen Seitenaufruf, es wird nichts gespeichert */
 const ID='20wX3sRE25g';
