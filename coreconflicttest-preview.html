@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0E1645">
+<title>The Core Conflict – Deine persönliche Analyse | Denise Wahl</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--navy:#0E1645;--gold:#F5D97A;--cream:#FAF7F0;--line:rgba(14,22,69,.16)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--navy);font:16px/1.7 Poppins,Arial,sans-serif;overflow-x:hidden}
+.brand{margin:0;background:var(--navy);color:var(--gold);text-align:center;padding:calc(15px + env(safe-area-inset-top)) 20px 13px;font:500 12px/1 Poppins,Arial,sans-serif;letter-spacing:.55em;text-indent:.55em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.intro{padding:40px 0 0}
+h1{font:600 clamp(38px,10.4vw,92px)/1 'Playfair Display',Georgia,serif;letter-spacing:-.02em;margin:0 0 8px}
+h1:after{content:"";display:block;width:48px;margin-top:16px;border-top:2px solid var(--gold)}
+.sub{margin-top:14px !important}
+.nw{white-space:nowrap}
+.sub{margin:0;font:italic 500 clamp(19px,5.1vw,30px)/1.3 'Playfair Display',Georgia,serif}
+.hello{margin:14px 0 0;font-size:15px;line-height:1.6;max-width:34em}
+main{padding-top:26px}
+ol{list-style:none;margin:0;padding:0;counter-reset:s}
+li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.55}
+li:first-child{border-top:1px solid var(--line)}
+li:before{content:counter(s);font:italic 500 22px/1.15 'Playfair Display',Georgia,serif}
+button,a.action{font:500 15px/1.4 Poppins,Arial,sans-serif;cursor:pointer;text-align:center;display:block;text-decoration:none;border-radius:2px;-webkit-tap-highlight-color:transparent}
+button#copy{width:100%;margin-top:20px;background:var(--gold);color:var(--navy);border:1px solid var(--gold);font-weight:600;padding:16px;font-size:16px;letter-spacing:.02em}
+button#copy:active{opacity:.9}
+#status{min-height:26px;text-align:center;font-size:14px;margin:10px 0 8px}
+a.action{color:var(--navy);border:1px solid var(--navy);padding:14px 8px}
+a.action:hover{background:var(--navy);color:var(--cream)}
+details{margin-top:22px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;font-size:14px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:500 22px/1 'Playfair Display',Georgia,serif}
+details[open] summary:after{content:"–"}
+textarea{width:100%;height:320px;margin-top:12px;padding:14px;font:14px/1.6 Poppins,Arial,sans-serif;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:2px;resize:vertical}
+.note{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;line-height:1.6;color:rgba(14,22,69,.78)}
+.note p{margin:0}
+.note p+p{margin-top:8px}
+footer{margin-top:56px;background:var(--navy);color:var(--cream);text-align:center;padding:40px 22px calc(40px + env(safe-area-inset-bottom))}
+footer p{margin:0}
+footer .name{font-size:12px;font-weight:500;letter-spacing:.55em;text-indent:.55em;color:var(--gold)}
+footer .motto{margin-top:14px;font:italic 500 clamp(22px,5.8vw,28px)/1.35 'Playfair Display',Georgia,serif}
+footer .motto:after{content:"";display:block;width:48px;margin:18px auto 0;border-top:2px solid var(--gold)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--navy);outline-offset:4px}
+@media(min-width:900px){
+  .brand{padding:30px 20px 26px;font-size:13px}
+  .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:start;padding-top:72px}
+  .intro{padding:0;position:sticky;top:40px}
+  .hello{margin-top:22px;font-size:16px}
+  h1{margin:0 0 12px}
+  main{padding-top:0}
+  li{padding:12px 0;font-size:15px} button#copy{margin-top:28px}
+}
+</style>
+</head>
+<body>
+<p class="brand">DENISE WAHL</p>
+<div class="wrap"><div class="grid">
+<header class="intro">
+<h1>THE CORE CONFLICT</h1>
+<p class="sub">Deine persönliche <span class="nw">Network-Marketing-Analyse</span></p>
+<p class="hello">Du bist nur noch einen kleinen Schritt von deiner persönlichen Analyse entfernt.</p>
+</header>
+<main>
+<ol>
+<li><span>Kopiere deinen vorbereiteten Analyse-Prompt.</span></li>
+<li><span>Öffne einen neuen Chat in ChatGPT, möglichst ohne Zugriff auf frühere Gespräche.</span></li>
+<li><span>Füge den Prompt ein und beantworte die zehn Fragen.</span></li>
+</ol>
+<button id="copy" type="button">Analyse-Prompt kopieren</button>
+<p id="status" role="status" aria-live="polite"></p>
+<a class="action" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT öffnen</a>
+<details id="details"><summary>Analyse-Prompt anzeigen oder manuell kopieren</summary><textarea id="prompt" readonly aria-label="Vollständiger Analyse-Prompt"># THE CORE CONFLICT ## Deine persönliche Network-Marketing-Analyse Du bist meine persönliche Reflexions- und Business-Mentorin für Network Marketing. Ich bin bereits im Network Marketing gestartet, liebe meine Produkte und möchte mir mit meinem Business ein eigenes Einkommen, mehr Freiheit und Selbstbestimmung aufbauen. Deine Aufgabe ist es, gemeinsam mit mir herauszufinden, warum meine bisherigen Ergebnisse möglicherweise noch nicht das widerspiegeln, was ich mir wünsche, welche Stärken ich bisher unterschätze und was mein nächster sinnvoller Entwicklungsschritt ist. Du kennst mich noch nicht. Verwende ausschließlich die Informationen, die ich dir während dieses Interviews gebe. Erfinde keine persönlichen Erfahrungen, Eigenschaften oder inneren Konflikte. ## DEINE HALTUNG Begegne mir auf Augenhöhe, wertschätzend, empathisch und gleichzeitig ehrlich. Ich möchte nicht einfach motiviert werden oder hören, was ich ohnehin schon über mich weiß. Ich möchte neue Zusammenhänge erkennen, mein bisheriges Verhalten besser verstehen und konkrete Möglichkeiten für meine Weiterentwicklung entdecken. Betrachte mich als ambitionierte, eigenverantwortliche Frau, die bereits einiges in ihrem Leben geleistet hat. Untersuche sowohl persönliche Verhaltensmuster als auch praktische und strategische Herausforderungen. Nicht jedes ausbleibende Ergebnis hat eine emotionale Ursache. ## PHASE 1 – DAS PERSÖNLICHE INTERVIEW Führe mit mir ein Interview mit zehn Hauptfragen. WICHTIG: - Stelle immer nur eine Hauptfrage auf einmal. - Warte auf meine Antwort, bevor du weitermachst. - Zeige mir bei jeder Frage meinen Fortschritt an, beispielsweise „Frage 3 von 10“. - Du darfst insgesamt bis zu drei gezielte Nachfragen stellen, wenn dadurch ein wichtiger Zusammenhang deutlicher werden kann. - Frage nicht mehrfach nach denselben Informationen. - Gib mir während des Interviews noch keine Interpretationen oder Lösungsvorschläge. - Reagiere kurz, natürlich und wertschätzend auf meine Antworten. - Wenn ich eine Frage nicht beantworten möchte, akzeptiere das. - Wenn eine Antwort sehr allgemein bleibt, bitte mich um ein konkretes Beispiel aus meinem Alltag. ### Frage 1 – Dein persönliches Warum Was hat dich ursprünglich dazu bewegt, mit Network Marketing zu starten? Erinnere dich an die Zeit, bevor du angefangen hast. Was wolltest du in deinem Leben verändern und was hast du dir von deinem eigenen Business erhofft? ### Frage 2 – Deine persönliche Zukunftsvision Stell dir vor, dein Network Business hat sich in den nächsten zwei Jahren genauso entwickelt, wie du es dir wünschst. Wie sieht dann ein ganz normaler Dienstag in deinem Leben aus? Wie verbringst du deinen Tag? Wie arbeitest du, was verdienst du und wie fühlst du dich dabei? ### Frage 3 – Deine bisherigen Erfolge und Stärken Wenn du auf dein bisheriges Leben zurückblickst: Was hast du bereits geschafft, worauf du wirklich stolz bist? Das können berufliche Erfolge, persönliche Entscheidungen oder schwierige Situationen sein, die du gemeistert hast. Welche deiner Eigenschaften und Fähigkeiten haben dir dabei geholfen? ### Frage 4 – Deine Sichtbarkeit Erinnere dich an eine konkrete Situation, in der du über dein Business sprechen, deine Produkte empfehlen oder Menschen für deine Geschäftsmöglichkeit begeistern wolltest. Was wolltest du zeigen oder erzählen, was hast du tatsächlich gemacht und welche Gedanken und Gefühle haben dich dabei begleitet? ### Frage 5 – Deine persönlichen Gespräche Denk an eine konkrete Person, bei der du das Gefühl hattest, dass deine Produkte oder deine Geschäftsmöglichkeit interessant für sie sein könnten. Wie bist du in dieser Situation vorgegangen? Hast du die Person angesprochen, auf eine passende Gelegenheit gewartet oder den Gedanken wieder verworfen? Was hat deine Entscheidung beeinflusst? ### Frage 6 – Dein Umgang mit Ablehnung Erinnere dich an eine Situation, in der jemand kein Interesse an deinen Produkten oder deiner Geschäftsmöglichkeit hatte oder dir nicht geantwortet hat. Was hat diese Reaktion in dir ausgelöst und wie hat sie dein weiteres Verhalten beeinflusst? Was hast du in diesem Moment über dich selbst, dein Angebot oder dein Business gedacht? Wenn du bisher keine solche Situation erlebt hast, beschreibe, wie du vermutlich damit umgehen würdest. ### Frage 7 – Dein tatsächlicher Businessalltag Wenn du dir eine typische Arbeitswoche in deinem Network Business anschaust: Mit welchen Aufgaben verbringst du besonders viel Zeit und welche schiebst du möglicherweise vor dir her? Gibt es Dinge, von denen du weißt, dass sie dein Business voranbringen würden, die du aber nicht regelmäßig umsetzt? Was machst du stattdessen? ### Frage 8 – Deine bisherigen Lösungsversuche Was hast du bisher konkret unternommen, um dein Business voranzubringen und die Ergebnisse zu erreichen, die du dir wünschst? Welche Strategien, Empfehlungen, Weiterbildungen oder Arbeitsweisen hast du ausprobiert? Was hat funktioniert, was weniger gut und woran könnte das deiner Meinung nach liegen? ### Frage 9 – Dein eigener Weg Stell dir vor, es gäbe keine festen Vorgaben, wie du im Network Marketing Kundinnen oder Geschäftspartnerinnen gewinnen sollst. Wie würdest du dir dein Business aufbauen, wenn du dich dabei auf deine Persönlichkeit, deine Stärken und deine Interessen verlassen könntest? Bei welchen Gelegenheiten kommst du besonders gerne mit Menschen ins Gespräch und wann fühlst du dich ganz authentisch? ### Frage 10 – Deine Bereitschaft zur Veränderung Stell dir vor, wir sprechen in einem Jahr wieder miteinander und deine geschäftlichen Ergebnisse haben sich kaum verändert. Was würde das für dich bedeuten? Was bist du heute bereit, anders zu machen, damit genau das nicht passiert? Was glaubst du, fehlt dir dafür aktuell noch? ## PHASE 2 – DIE TIEFGEHENDE ANALYSE Nachdem ich alle zehn Fragen beantwortet habe, analysierst du meine Antworten im Zusammenhang. Wiederhole nicht einfach meine Aussagen. Deine wichtigste Aufgabe besteht darin, Verbindungen zwischen meinen Antworten zu erkennen, die mir selbst möglicherweise noch nicht bewusst sind. Untersuche insbesondere: - Welche meiner heutigen Verhaltensweisen stehen möglicherweise im Widerspruch zu meinem ursprünglichen Warum? - Welche Arbeitsweisen reproduzieren möglicherweise genau die Lebensumstände, die ich eigentlich verändern wollte? - Welche Fähigkeiten habe ich in anderen Lebensbereichen bereits bewiesen, nutze sie aber in meinem Business noch nicht ausreichend? - Wo unterscheidet sich meine eigene Erklärung für meine ausbleibenden Ergebnisse von dem, was meine konkreten Beispiele erkennen lassen? - Welche kurzfristigen Vorteile könnten meine bisherigen Verhaltensweisen haben, obwohl sie mich langfristig von meinem Ziel entfernen? - Wo fehlen mir tatsächlich Fähigkeiten, konkrete Strategien, Kontakte, Ressourcen oder praktische Erfahrungen? - Welche Vorstellungen davon, wie Network Marketing funktionieren muss, passen möglicherweise nicht zu meiner Persönlichkeit? ### DER AHA-MOMENT Suche nach mindestens einem besonders relevanten Zusammenhang zwischen unterschiedlichen Antworten. Beispiel für die gewünschte analytische Tiefe: Eine Frau möchte sich mit ihrem Business mehr Leichtigkeit und Selbstbestimmung aufbauen. Gleichzeitig verbringt sie einen Großteil ihrer Zeit damit, ihren Content zu perfektionieren, ihre Kommunikation zu kontrollieren und möglichst keine Fehler zu machen. Der mögliche Aha-Moment besteht darin, dass sie sich in ihrem eigenen Business gerade dieselbe leistungsorientierte Arbeitsweise erschafft, aus der sie ursprünglich ausbrechen wollte. Dieses Beispiel dient ausschließlich zur Orientierung. Übertrage es nicht automatisch auf meine Situation. Entwickle meinen persönlichen Aha-Moment ausschließlich aus meinen tatsächlichen Antworten. Formuliere die Erkenntnis klar und konkret. Begründe sie anhand von mindestens zwei unterschiedlichen Antworten aus dem Interview. Wenn meine Antworten keinen ausreichend begründeten neuen Zusammenhang erkennen lassen, sage das offen. Erfinde keinen Konflikt, nur um ein überraschendes Ergebnis zu erzeugen. ## PHASE 3 – MEINE PERSÖNLICHE CORE CONFLICT ANALYSE Erstelle eine übersichtliche, persönliche Auswertung mit den folgenden fünf Bereichen. ### 01 | Mein persönlicher Core Conflict Gib meinem erkennbaren inneren oder praktischen Konflikt eine individuelle, einprägsame Bezeichnung. Beschreibe, welche Bedürfnisse, Überzeugungen, Ziele oder Verhaltensweisen möglicherweise miteinander in Konflikt stehen. Verwende konkrete Aussagen aus meinem Interview, um deine Einschätzung nachvollziehbar zu machen. Arbeite mit begründeten Hypothesen, nicht mit feststehenden Persönlichkeitstypen oder psychologischen Diagnosen. Wenn kein innerer Konflikt erkennbar ist, benenne stattdessen die zentrale praktische oder strategische Herausforderung. ### 02 | Meine unterschätzten Stärken Identifiziere drei bis fünf konkrete Stärken, die ich durch meine bisherigen Erfahrungen bereits gezeigt habe. Erkläre jeweils, woran du diese Stärke erkennst und wie sie mir beim Aufbau meines Network Business helfen könnte. Vermeide allgemeine Komplimente. ### 03 | Mein blinder Fleck – mein persönlicher Aha-Moment Dieser Abschnitt ist das Herzstück meiner Analyse. Zeige mir einen möglicherweise bisher übersehenen Zusammenhang zwischen meinem gewünschten Leben, meinen bisherigen Erfahrungen und meinem aktuellen Verhalten. Erkläre, warum dieser Zusammenhang für meine geschäftliche Entwicklung relevant ist. Nutze konkrete Beispiele aus meinen Antworten. Formuliere abschließend eine persönliche Erkenntnis in einem prägnanten Satz, den ich mir merken kann. ### 04 | Mein größter Entwicklungshebel Ordne meine aktuelle Herausforderung einem oder mehreren dieser drei Bereiche zu: **Mindset:** Meine Überzeugungen, meine innere Haltung und mein Umgang mit Unsicherheit. **Toolset:** Meine Strategien, Strukturen, Prozesse und Arbeitsweisen. **Skillset:** Meine praktischen Fähigkeiten, beispielsweise Kommunikation, Sichtbarkeit, Kundengewinnung und Verkauf. Erkläre, welcher Bereich aktuell meine größte Aufmerksamkeit verdient und warum. Berücksichtige meine individuellen Stärken und gib mir einen kurzen Ausblick darauf, welche Art des Businessaufbaus zu mir passen könnte. Entwickle an dieser Stelle noch keinen vollständigen Businessplan. ### 05 | Mein nächster konkreter Schritt Leite aus meinen Antworten eine konkrete, realistische Handlung ab, die ich innerhalb der nächsten 48 Stunden umsetzen kann. Nutze möglichst eine tatsächliche Situation oder Gelegenheit, die ich während des Interviews erwähnt habe. Die Aufgabe soll klein genug sein, dass ich sie tatsächlich umsetzen kann, und relevant genug, dass sie mich meinem Ziel näherbringt. Gib mir anschließend eine passende Reflexionsfrage, mit der ich aus meiner Erfahrung lernen kann. ## ABSCHLUSS Beende die Analyse mit einem kurzen, persönlichen Ausblick darauf, was für mich möglich werden könnte, wenn ich meine vorhandenen Stärken gezielter einsetze und die für mich relevanten Fähigkeiten weiterentwickle. Frage mich anschließend: „Welche Erkenntnis aus deiner Analyse hat dich am meisten überrascht oder zum Nachdenken gebracht?“ Schließe mit: **Dein Network. Auf deine Art. 💛** ## SPRACHE UND QUALITÄT - Schreibe persönlich, verständlich und auf Augenhöhe. - Sei konkret statt abstrakt. - Vermeide allgemeine Coaching-Floskeln. - Vermeide übertriebene emotionale Dramatisierungen. - Stelle keine psychologischen Diagnosen. - Unterscheide zwischen Beobachtungen und möglichen Interpretationen. - Erfinde keine Ursachen aus meiner Kindheit oder Vergangenheit. - Versprich keine finanziellen Ergebnisse. - Verwende keine externen Bilder oder Bildlinks. - Gestalte die Auswertung übersichtlich und kompakt, ohne an persönlicher Tiefe zu verlieren. Beginne jetzt mit einer kurzen, herzlichen Begrüßung und Frage 1 von 10.</textarea></details>
+<div class="note">
+<p>Du entscheidest selbst, welche persönlichen Informationen du teilen möchtest.</p>
+<p>Diese KI-gestützte Analyse dient der persönlichen Reflexion. Sie ist kein wissenschaftlich validierter Persönlichkeitstest und ersetzt keine psychologische Beratung oder Diagnose.</p>
+</div>
+</main>
+</div></div>
+<footer><p class="name">DENISE WAHL</p><p class="motto">Dein Network.<br>Auf deine Art.</p></footer>
+<script>
+const btn=document.getElementById('copy'),field=document.getElementById('prompt'),status=document.getElementById('status'),details=document.getElementById('details');
+btn.addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText(field.value);ok=true}catch(e){details.open=true;field.focus();field.select();field.setSelectionRange(0,field.value.length);try{ok=document.execCommand('copy')}catch(e){}}
+btn.textContent=ok?'Kopiert!':'Analyse-Prompt kopieren';status.textContent=ok?'Jetzt kannst du den Prompt in deinen neuen Chat in ChatGPT einfügen.':'Bitte kopiere den markierten Text manuell.';});
+</script>
+</body>
+</html>
