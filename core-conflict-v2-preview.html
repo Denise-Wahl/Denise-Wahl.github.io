@@ -109,14 +109,8 @@ a:focus-visible,summary:focus-visible,.btn:focus-visible,input:focus-visible{out
 .signup .sub{margin-top:8px;font:italic 400 clamp(26px,7vw,44px)/1.15 'Playfair Display',Georgia,serif;color:var(--gold)}
 .signup .lead{margin-top:20px;font-size:16.5px;color:rgba(255,255,255,.86);max-width:28em}
 .form{border-top:1px solid rgba(245,217,122,.45);padding-top:26px;max-width:460px}
-.form label{display:block;font:500 11.5px/1.4 Poppins,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:8px}
-.form .f+.f{margin-top:18px}
-.form input{width:100%;font:400 16px/1.4 Poppins,Arial,sans-serif;color:#fff;background:transparent;border:0;border-bottom:1px solid rgba(255,255,255,.45);border-radius:0;padding:10px 0;-webkit-appearance:none;appearance:none}
-.form input::placeholder{color:rgba(255,255,255,.4)}
-.form input:focus{outline:none;border-bottom-color:var(--gold)}
-.form .btn{display:block;width:100%;margin-top:30px}
+.form iframe{display:block}
 .form .info{text-align:center}
-.form .note{margin-top:14px;font-size:12px;text-align:center;color:rgba(255,255,255,.5)}
 
 /* 8 FAQ + FOOTER */
 .faq{background:var(--cream);padding:80px 0 84px}
@@ -272,15 +266,11 @@ footer nav a{color:var(--cream);text-decoration:none;margin:0 8px;border-bottom:
 <p class="sub">Fang heute damit an.</p>
 <p class="lead">Finde mit 10 Fragen heraus, was dich bisher davon abhält, dir das Business aufzubauen, das du dir wünschst.</p>
 </div>
-<!-- Alfima-Anbindung: Lead-Link „coreconflict“ (Link-ID 66459), Felder Vorname + E-Mail,
-     Danke-Seite coreconflicttest.html, Automation 8191. In der Vorschau keine Übermittlung. -->
-<form class="form rv" id="cc-form" data-alfima-link-id="66459" data-alfima-path="coreconflict" data-preview="true" novalidate>
-<div class="f"><label for="cc-name">Vorname</label><input id="cc-name" name="first_name" type="text" autocomplete="given-name" placeholder="Dein Vorname"></div>
-<div class="f"><label for="cc-mail">E-Mail-Adresse</label><input id="cc-mail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="deine@email.de"></div>
-<button class="btn" type="submit">Jetzt meinen kostenfreien Selbsttest starten</button>
+<!-- Alfima-Lead-Formular „coreconflict“ – Original-Einbettungscode von Alfima, unverändert -->
+<div class="form rv">
+<iframe src="https://alfima.com/denisewahl/leads/coreconflict/embed" style="width:100%;border:none;min-height:400px;" title="Lead Form"></iframe> <script>(function(){var u=new URL("https://alfima.com/denisewahl/leads/coreconflict/embed");var allowedOrigin=u.origin;var iframe=document.currentScript&&document.currentScript.previousElementSibling;window.addEventListener("message",function(e){if(e.origin!==allowedOrigin)return;if(!e.data||typeof e.data.type!=="string")return;if(e.data.type==="alfima-embed-resize"){if(iframe&&iframe.tagName==="IFRAME")iframe.style.height=e.data.height+"px";}else if(e.data.type==="alfima-embed-redirect"){var url=e.data.url;if(typeof url==="string"&&/^https?:\/\//.test(url)){window.top.location.href=url;}}});})();</script>
 <p class="info">10 Fragen · Persönliche KI-Auswertung · Kostenfrei</p>
-<p class="note" id="cc-note" role="status">Vorschau: Die Anmeldung ist hier noch deaktiviert.</p>
-</form>
+</div>
 </div></section>
 
 <!-- ABSCHNITT 8 – FAQ -->
@@ -312,8 +302,6 @@ if(!reduce){
   const run=()=>{const vh=window.innerHeight;px.forEach(el=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;el.style.transform='translate3d(0,'+((r.top+r.height/2-vh/2)*-parseFloat(el.dataset.speed)).toFixed(1)+'px,0)';});tick=false;};
   window.addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(run);}},{passive:true});run();
 }
-const f=document.getElementById('cc-form');
-f.addEventListener('submit',e=>{e.preventDefault();document.getElementById('cc-note').textContent='Vorschau: Es wurden keine Daten übermittelt.';});
 }
 </script>
 </body>
