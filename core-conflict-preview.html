@@ -46,11 +46,11 @@ b{font-weight:600}
 .hero .top{position:relative;z-index:3;background:var(--navy);padding-bottom:14px !important;text-align:center;padding:calc(18px + env(safe-area-inset-top)) 20px 0;margin:0;font:500 12px/1 Poppins,Arial,sans-serif;letter-spacing:.55em;text-indent:.55em;color:var(--gold);text-shadow:0 1px 8px rgba(14,22,69,.5)}
 .hero .txt{position:relative;z-index:2;margin-top:-96px;padding:0 24px 48px;max-width:1180px;margin-left:auto;margin-right:auto}
 .hero .kicker{color:var(--gold)}
-.hero h1 em{display:block;margin-top:.12em}
-.hero h1{font-size:clamp(36px,9.8vw,88px);line-height:1.05;margin:14px 0 16px;max-width:9.5em}
-.hero .sub{font:italic 400 clamp(18px,4.9vw,25px)/1.4 'Playfair Display',Georgia,serif;max-width:22em}
-.hero .desc{margin-top:12px;font-size:15px;line-height:1.65;color:rgba(255,255,255,.85);max-width:30em}
-.hero .btn{margin-top:24px}
+.hero h1{font-size:clamp(32px,8.8vw,76px);line-height:1.08;margin:14px 0 0;max-width:11em;font-weight:500;color:#fff}
+.hero .subhl{font:italic 400 clamp(26px,7vw,58px)/1.1 'Playfair Display',Georgia,serif;color:var(--gold);margin:10px 0 0;max-width:11em}
+.hero .desc{margin-top:18px;font-size:15px;line-height:1.7;color:rgba(255,255,255,.86);max-width:32em}
+.hero .desc p+p{margin-top:10px}
+.hero .btn{margin-top:28px}
 .hero .small{color:#fff}
 .ask{background:var(--navy);color:#fff;padding:70px 0 90px}
 .ask q{display:block;quotes:"„" """;font:italic 400 clamp(38px,10.5vw,92px)/1.06 'Playfair Display',Georgia,serif;max-width:11em}
@@ -138,7 +138,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offs
 @media(min-width:860px){
   .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end}
   .hero .bg{position:absolute;inset:0;height:auto;min-height:0}
-  .hero .bg img{object-position:75% 45%}
+  .hero .bg img{object-position:68% 42%}
   .hero .bg:after{background:linear-gradient(90deg,rgba(14,22,69,.82) 0%,rgba(14,22,69,.5) 34%,rgba(14,22,69,0) 60%),linear-gradient(180deg,rgba(14,22,69,.4) 0%,rgba(14,22,69,0) 18%,rgba(14,22,69,0) 70%,var(--navy) 100%)}
   .hero .txt{margin-top:0;width:100%;padding:110px 24px 72px}
   .hero .txt>*{max-width:540px}
@@ -172,9 +172,12 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offs
 <div class="bg"><picture data-speed=".12"><img src="core-conflict-hero.webp" alt="Mediterrane Tür mit Meerblick im Sonnenlicht" fetchpriority="high"></picture></div>
 <div class="txt">
 <p class="kicker">The Core Conflict · Für Networkerinnen</p>
-<h1>Du hast große Pläne mit deinem Network. <em class="g">Was hält dich noch davon ab, sie wahr werden zu lassen?</em></h1>
-<p class="sub">Neue Kundinnen, ein wachsendes Team und ein eigenes Einkommen, das dir mehr Möglichkeiten im Leben eröffnet. Genau dafür bist du gestartet.</p>
-<p class="desc">Finde mit meinem kostenfreien KI-Selbsttest heraus, warum du dich auf dem Weg dorthin immer wieder zurückhältst und wo du ansetzen kannst.</p>
+<h1>Du hast große Pläne mit deinem Network.</h1>
+<p class="subhl">Was hält dich noch davon ab, sie wahr werden zu lassen?</p>
+<div class="desc">
+<p>Neue Kundinnen, ein wachsendes Team und ein eigenes Einkommen, das dir mehr Möglichkeiten im Leben eröffnet. Genau dafür bist du gestartet.</p>
+<p>Finde mit meinem kostenfreien KI-Selbsttest heraus, warum du dich auf dem Weg dorthin immer wieder zurückhältst und wo du ansetzen kannst.</p>
+</div>
 <a class="btn" href="#selbsttest">Jetzt meinen kostenfreien Selbsttest starten</a>
 <p class="small">10 Fragen · Persönliche KI-Auswertung · Kostenfrei</p>
 </div>
