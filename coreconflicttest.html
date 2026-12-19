@@ -1,395 +1,100 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5DNRN87R');</script>
-<!-- End Google Tag Manager -->
-<meta charset="UTF-8">
-<title>The Core Conflict Test | Denise Wahl</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0E1645">
+<title>The Core Conflict – Deine persönliche Analyse | Denise Wahl</title>
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
-
-  :root {
-    --pink: #d4a84b;
-    --teal: #0e1645;
-    --teal-deep: #03061a;
-    --white: #ffffff;
-    --cream: #f4f5fb;
-    --text-dark: #03061a;
-    --text-mid: #2a3460;
-    --text-soft: #6a75a0;
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  body {
-    font-family: 'Inter', sans-serif;
-    color: var(--text-dark);
-    background: var(--white);
-  }
-
-  .page {
-    width: 210mm;
-    min-height: 297mm;
-    margin: 0 auto 24px;
-    background: var(--white);
-    position: relative;
-    overflow: hidden;
-    page-break-after: always;
-  }
-
-  /* ===== COVER PAGE ===== */
-  .cover {
-    display: flex;
-    flex-direction: column;
-  }
-  .cover-frame {
-    margin: 28px;
-    border: 1px solid rgba(14,22,69,0.35);
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    position: relative;
-    overflow: hidden;
-  }
-  .cover-photo-wrap {
-    height: 33%;
-    background: var(--white);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-  }
-  .cover-photo {
-    max-width: 60%;
-    max-height: 100%;
-    object-fit: contain;
-    display: block;
-  }
-  .cover-color-block {
-    flex: 1;
-    background: #0e1645;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    position: relative;
-  }
-  .cover-color-block h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-weight: 300;
-    letter-spacing: 0.25em;
-    text-transform: uppercase;
-    font-size: 1rem;
-    color: rgba(255,255,255,0.65);
-    z-index: 1;
-    margin-bottom: 6px;
-  }
-  .cover-color-block h2 {
-    font-family: 'Cormorant Garamond', serif;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    font-size: 2.6rem;
-    color: var(--white);
-    margin-top: 0;
-    line-height: 1.15;
-    z-index: 1;
-  }
-  .cover-gold {
-    background: linear-gradient(105deg, #a07828 0%, #d4a84b 30%, #f5d97a 50%, #d4a84b 70%, #a07828 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    font-style: italic;
-    font-weight: 700;
-  }
-  .cover-brand-bar {
-    background: var(--teal-deep);
-    padding: 22px;
-    text-align: center;
-  }
-  .cover-brand-bar span {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.3rem;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--pink);
-  }
-
-  /* ===== CONTENT PAGES ===== */
-  .content-page {
-    display: flex;
-    flex-direction: column;
-  }
-  .header-banner {
-    height: 70px;
-    background: linear-gradient(120deg, var(--teal-deep) 0%, var(--teal) 55%, var(--teal-deep) 100%);
-    display: flex;
-    align-items: center;
-    padding: 0 40px;
-    position: relative;
-    overflow: hidden;
-  }
-  .header-banner::before {
-    content: "";
-    position: absolute;
-    left: -10%;
-    top: -40%;
-    width: 220px;
-    height: 220px;
-    background: radial-gradient(circle, rgba(255,255,255,0.25), transparent 65%);
-  }
-  .header-banner span {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.1rem;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--white);
-    z-index: 1;
-  }
-
-  .content-body {
-    flex: 1;
-    padding: 48px 56px;
-  }
-
-  .content-body h3.section-title {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 1.6rem;
-    font-weight: 600;
-    color: var(--teal-deep);
-    margin-bottom: 18px;
-    padding-bottom: 10px;
-    border-bottom: 2px solid var(--pink);
-    display: inline-block;
-  }
-
-  .steps {
-    list-style: none;
-    counter-reset: step;
-    margin-bottom: 32px;
-  }
-  .steps li {
-    counter-increment: step;
-    position: relative;
-    padding-left: 40px;
-    margin-bottom: 14px;
-    font-size: 0.92rem;
-    color: var(--text-mid);
-    line-height: 1.6;
-  }
-  .steps li::before {
-    content: counter(step);
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 26px;
-    height: 26px;
-    border-radius: 50%;
-    background: var(--teal);
-    color: var(--white);
-    font-weight: 700;
-    font-size: 0.8rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .steps li strong { color: var(--text-dark); }
-
-  .note-box {
-    background: var(--cream);
-    border-left: 3px solid var(--pink);
-    border-radius: 10px;
-    padding: 16px 20px;
-    font-size: 0.85rem;
-    color: var(--text-mid);
-    margin-bottom: 8px;
-  }
-
-  .prompt-box {
-    background: var(--cream);
-    border: 1px solid rgba(14,22,69,0.2);
-    border-radius: 14px;
-    padding: 28px 32px;
-    font-size: 0.88rem;
-    color: var(--text-dark);
-    line-height: 1.75;
-    white-space: pre-wrap;
-  }
-  .prompt-label {
-    display: inline-block;
-    background: var(--teal-deep);
-    color: var(--white);
-    font-size: 0.7rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    padding: 5px 14px;
-    border-radius: 20px;
-    margin-bottom: 14px;
-  }
-
-  .questions {
-    margin-top: 10px;
-  }
-  .question-card {
-    background: var(--white);
-    border: 1px solid rgba(14,22,69,0.2);
-    border-left: 4px solid var(--teal);
-    border-radius: 10px;
-    padding: 18px 22px;
-    margin-bottom: 16px;
-  }
-  .question-card .q-num {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--pink);
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    display: block;
-    margin-bottom: 6px;
-  }
-  .question-card p {
-    font-size: 0.93rem;
-    color: var(--text-dark);
-    line-height: 1.6;
-  }
-  .answer-line {
-    border-bottom: 1px dashed var(--text-soft);
-    height: 22px;
-    margin-top: 10px;
-  }
-
-  .footer-banner {
-    height: 26px;
-    background: var(--teal-deep);
-    position: relative;
-  }
-  .footer-banner::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 3px;
-    background: linear-gradient(90deg, var(--pink), var(--cream), var(--teal));
-  }
-
-  @media print {
-    body { background: var(--white); }
-    .page { margin: 0; box-shadow: none; }
-  }
+:root{--navy:#0E1645;--gold:#F5D97A;--cream:#FAF7F0;--line:rgba(14,22,69,.16)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--navy);font:16px/1.7 Poppins,Arial,sans-serif;overflow-x:hidden}
+.brand{margin:0;background:var(--navy);color:var(--gold);text-align:center;padding:calc(15px + env(safe-area-inset-top)) 20px 13px;font:500 12px/1 Poppins,Arial,sans-serif;letter-spacing:.55em;text-indent:.55em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.intro{padding:40px 0 0}
+h1{font:600 clamp(38px,10.4vw,92px)/1 'Playfair Display',Georgia,serif;letter-spacing:-.02em;margin:0 0 8px}
+h1:after{content:"";display:block;width:48px;margin-top:16px;border-top:2px solid var(--gold)}
+.sub{margin-top:14px !important}
+.nw{white-space:nowrap}
+.sub{margin:0;font:italic 500 clamp(19px,5.1vw,30px)/1.3 'Playfair Display',Georgia,serif}
+.hello{margin:14px 0 0;font-size:15px;line-height:1.6;max-width:34em}
+main{padding-top:26px}
+ol{list-style:none;margin:0;padding:0;counter-reset:s}
+li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.55}
+li:first-child{border-top:1px solid var(--line)}
+li:before{content:counter(s);font:italic 500 22px/1.15 'Playfair Display',Georgia,serif}
+button,a.action{font:500 15px/1.4 Poppins,Arial,sans-serif;cursor:pointer;text-align:center;display:block;text-decoration:none;border-radius:2px;-webkit-tap-highlight-color:transparent}
+button#copy{width:100%;margin-top:20px;background:var(--gold);color:var(--navy);border:1px solid var(--gold);font-weight:600;padding:16px;font-size:16px;letter-spacing:.02em}
+button#copy:active{opacity:.9}
+#status{min-height:26px;text-align:center;font-size:14px;margin:10px 0 8px}
+a.action{color:var(--navy);border:1px solid var(--navy);padding:14px 8px}
+a.action:hover{background:var(--navy);color:var(--cream)}
+details{margin-top:22px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;font-size:14px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font:500 22px/1 'Playfair Display',Georgia,serif}
+details[open] summary:after{content:"–"}
+textarea{width:100%;height:320px;margin-top:12px;padding:14px;font:14px/1.6 Poppins,Arial,sans-serif;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:2px;resize:vertical}
+.help{margin-top:18px;padding:14px 16px;background:#fff;border-left:2px solid var(--gold);font-size:14px;line-height:1.6}
+.help p{margin:0}
+.help p+p{margin-top:8px}
+.help strong{font-weight:600}
+.note{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;line-height:1.6;color:rgba(14,22,69,.78)}
+.note p{margin:0}
+.note p+p{margin-top:8px}
+footer{margin-top:56px;background:var(--navy);color:var(--cream);text-align:center;padding:40px 22px calc(40px + env(safe-area-inset-bottom))}
+footer p{margin:0}
+footer .name{font-size:12px;font-weight:500;letter-spacing:.55em;text-indent:.55em;color:var(--gold)}
+footer .motto{margin-top:14px;font:italic 500 clamp(22px,5.8vw,28px)/1.35 'Playfair Display',Georgia,serif}
+footer .motto:after{content:"";display:block;width:48px;margin:18px auto 0;border-top:2px solid var(--gold)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--navy);outline-offset:4px}
+@media(min-width:900px){
+  .brand{padding:30px 20px 26px;font-size:13px}
+  .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:start;padding-top:72px}
+  .intro{padding:0;position:sticky;top:40px}
+  .hello{margin-top:22px;font-size:16px}
+  h1{margin:0 0 12px}
+  main{padding-top:0}
+  li{padding:12px 0;font-size:15px} button#copy{margin-top:28px}
+}
 </style>
 </head>
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5DNRN87R"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-
-<!-- ===================== COVER PAGE ===================== -->
-<div class="page cover">
-  <div class="cover-frame">
-        <div class="cover-photo-wrap"><img class="cover-photo" src="https://denise-wahl.github.io/denise-kleid.jpg" alt="Denise Wahl"></div>
-    <div class="cover-color-block">
-      <h1>Workbook</h1>
-      <h2>The <span class="cover-gold">Core Conflict</span></h2>
-    </div>
-  </div>
-  <div class="cover-brand-bar">
-    <span>Denise Wahl</span>
-  </div>
+<p class="brand">DENISE WAHL</p>
+<div class="wrap"><div class="grid">
+<header class="intro">
+<h1>THE CORE CONFLICT</h1>
+<p class="sub">Deine persönliche <span class="nw">Network-Marketing-Analyse</span></p>
+<p class="hello">Du bist nur noch einen kleinen Schritt von deiner persönlichen Analyse entfernt.</p>
+</header>
+<main>
+<ol>
+<li><span>Kopiere deinen vorbereiteten Analyse-Prompt.</span></li>
+<li><span>Öffne einen neuen Chat in ChatGPT, möglichst ohne Zugriff auf frühere Gespräche.</span></li>
+<li><span>Füge den Prompt ein und beantworte die zehn Fragen.</span></li>
+</ol>
+<button id="copy" type="button">Analyse-Prompt kopieren</button>
+<p id="status" role="status" aria-live="polite"></p>
+<a class="action" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT öffnen</a>
+<div class="help">
+<p><strong>Du hast ChatGPT noch nie benutzt? Kein Problem!</strong> Für deinen Selbsttest benötigst du kein kostenpflichtiges Abo.</p>
+<p>Kopiere den vorbereiteten Text über den Button und öffne ChatGPT. Füge den kopierten Text in das Nachrichtenfeld ein und sende ihn wie eine normale Nachricht ab. ChatGPT beginnt anschließend automatisch mit der ersten Frage.</p>
 </div>
-
-<!-- ===================== CONTENT PAGE 1 ===================== -->
-<div class="page content-page">
-  <div class="header-banner" style="display: flex; justify-content: center; align-items: center; width: 100%;"><span style="text-align: center;">Denise Wahl · The Core Conflict Test</span></div>
-  <div class="content-body">
-
-    <h3 class="section-title">🎯 The Core Conflict Test</h3>
-    <p style="font-size:1.05rem; color: var(--text-mid); margin-bottom: 28px; line-height: 1.7;">
-      Finde heraus, was dich wirklich davon abhält, dein Network Marketing selbstbewusst zu zeigen.
-    </p>
-
-    <h3 class="section-title" style="font-size:1.2rem;">So funktioniert es</h3>
-    <ul class="steps">
-      <li>Kopiere den Prompt auf der nächsten Seite komplett.</li>
-      <li>Füge ihn in ChatGPT oder Claude ein.</li>
-      <li>Die KI stellt dir alle Fragen einzeln — beantworte sie so ehrlich wie möglich, schriftlich oder per Sprachnachricht.</li>
-      <li>Am Ende bekommst du deine persönliche Auswertung.</li>
-    </ul>
-
-    <div class="note-box">
-      🎙 Nimm dir 10–15 Minuten Zeit, am besten in Ruhe. Antworte so ehrlich wie möglich — es lohnt sich.
-    </div>
-
-  </div>
-  <div class="footer-banner"></div>
+<details id="details"><summary>Analyse-Prompt anzeigen oder manuell kopieren</summary><textarea id="prompt" readonly aria-label="Vollständiger Analyse-Prompt"># THE CORE CONFLICT ## Deine persönliche Network-Marketing-Analyse Du bist meine persönliche Reflexions- und Business-Mentorin für Network Marketing. Ich bin bereits im Network Marketing gestartet, liebe meine Produkte und möchte mir mit meinem Business ein eigenes Einkommen, mehr Freiheit und Selbstbestimmung aufbauen. Deine Aufgabe ist es, gemeinsam mit mir herauszufinden, warum meine bisherigen Ergebnisse möglicherweise noch nicht das widerspiegeln, was ich mir wünsche, welche Stärken ich bisher unterschätze und was mein nächster sinnvoller Entwicklungsschritt ist. Du kennst mich noch nicht. Verwende ausschließlich die Informationen, die ich dir während dieses Interviews gebe. Erfinde keine persönlichen Erfahrungen, Eigenschaften oder inneren Konflikte. ## DEINE HALTUNG Begegne mir auf Augenhöhe, wertschätzend, empathisch und gleichzeitig ehrlich. Ich möchte nicht einfach motiviert werden oder hören, was ich ohnehin schon über mich weiß. Ich möchte neue Zusammenhänge erkennen, mein bisheriges Verhalten besser verstehen und konkrete Möglichkeiten für meine Weiterentwicklung entdecken. Betrachte mich als ambitionierte, eigenverantwortliche Frau, die bereits einiges in ihrem Leben geleistet hat. Untersuche sowohl persönliche Verhaltensmuster als auch praktische und strategische Herausforderungen. Nicht jedes ausbleibende Ergebnis hat eine emotionale Ursache. ## PHASE 1 – DAS PERSÖNLICHE INTERVIEW Führe mit mir ein Interview mit zehn Hauptfragen. WICHTIG: - Stelle immer nur eine Hauptfrage auf einmal. - Warte auf meine Antwort, bevor du weitermachst. - Zeige mir bei jeder Frage meinen Fortschritt an, beispielsweise „Frage 3 von 10“. - Du darfst insgesamt bis zu drei gezielte Nachfragen stellen, wenn dadurch ein wichtiger Zusammenhang deutlicher werden kann. - Frage nicht mehrfach nach denselben Informationen. - Gib mir während des Interviews noch keine Interpretationen oder Lösungsvorschläge. - Reagiere kurz, natürlich und wertschätzend auf meine Antworten. - Wenn ich eine Frage nicht beantworten möchte, akzeptiere das. - Wenn eine Antwort sehr allgemein bleibt, bitte mich um ein konkretes Beispiel aus meinem Alltag. ### Frage 1 – Dein persönliches Warum Was hat dich ursprünglich dazu bewegt, mit Network Marketing zu starten? Erinnere dich an die Zeit, bevor du angefangen hast. Was wolltest du in deinem Leben verändern und was hast du dir von deinem eigenen Business erhofft? ### Frage 2 – Deine persönliche Zukunftsvision Stell dir vor, dein Network Business hat sich in den nächsten zwei Jahren genauso entwickelt, wie du es dir wünschst. Wie sieht dann ein ganz normaler Dienstag in deinem Leben aus? Wie verbringst du deinen Tag? Wie arbeitest du, was verdienst du und wie fühlst du dich dabei? ### Frage 3 – Deine bisherigen Erfolge und Stärken Wenn du auf dein bisheriges Leben zurückblickst: Was hast du bereits geschafft, worauf du wirklich stolz bist? Das können berufliche Erfolge, persönliche Entscheidungen oder schwierige Situationen sein, die du gemeistert hast. Welche deiner Eigenschaften und Fähigkeiten haben dir dabei geholfen? ### Frage 4 – Deine Sichtbarkeit Erinnere dich an eine konkrete Situation, in der du über dein Business sprechen, deine Produkte empfehlen oder Menschen für deine Geschäftsmöglichkeit begeistern wolltest. Was wolltest du zeigen oder erzählen, was hast du tatsächlich gemacht und welche Gedanken und Gefühle haben dich dabei begleitet? ### Frage 5 – Deine persönlichen Gespräche Denk an eine konkrete Person, bei der du das Gefühl hattest, dass deine Produkte oder deine Geschäftsmöglichkeit interessant für sie sein könnten. Wie bist du in dieser Situation vorgegangen? Hast du die Person angesprochen, auf eine passende Gelegenheit gewartet oder den Gedanken wieder verworfen? Was hat deine Entscheidung beeinflusst? ### Frage 6 – Dein Umgang mit Ablehnung Erinnere dich an eine Situation, in der jemand kein Interesse an deinen Produkten oder deiner Geschäftsmöglichkeit hatte oder dir nicht geantwortet hat. Was hat diese Reaktion in dir ausgelöst und wie hat sie dein weiteres Verhalten beeinflusst? Was hast du in diesem Moment über dich selbst, dein Angebot oder dein Business gedacht? Wenn du bisher keine solche Situation erlebt hast, beschreibe, wie du vermutlich damit umgehen würdest. ### Frage 7 – Dein tatsächlicher Businessalltag Wenn du dir eine typische Arbeitswoche in deinem Network Business anschaust: Mit welchen Aufgaben verbringst du besonders viel Zeit und welche schiebst du möglicherweise vor dir her? Gibt es Dinge, von denen du weißt, dass sie dein Business voranbringen würden, die du aber nicht regelmäßig umsetzt? Was machst du stattdessen? ### Frage 8 – Deine bisherigen Lösungsversuche Was hast du bisher konkret unternommen, um dein Business voranzubringen und die Ergebnisse zu erreichen, die du dir wünschst? Welche Strategien, Empfehlungen, Weiterbildungen oder Arbeitsweisen hast du ausprobiert? Was hat funktioniert, was weniger gut und woran könnte das deiner Meinung nach liegen? ### Frage 9 – Dein eigener Weg Stell dir vor, es gäbe keine festen Vorgaben, wie du im Network Marketing Kundinnen oder Geschäftspartnerinnen gewinnen sollst. Wie würdest du dir dein Business aufbauen, wenn du dich dabei auf deine Persönlichkeit, deine Stärken und deine Interessen verlassen könntest? Bei welchen Gelegenheiten kommst du besonders gerne mit Menschen ins Gespräch und wann fühlst du dich ganz authentisch? ### Frage 10 – Deine Bereitschaft zur Veränderung Stell dir vor, wir sprechen in einem Jahr wieder miteinander und deine geschäftlichen Ergebnisse haben sich kaum verändert. Was würde das für dich bedeuten? Was bist du heute bereit, anders zu machen, damit genau das nicht passiert? Was glaubst du, fehlt dir dafür aktuell noch? ## PHASE 2 – DIE TIEFGEHENDE ANALYSE Nachdem ich alle zehn Fragen beantwortet habe, analysierst du meine Antworten im Zusammenhang. Wiederhole nicht einfach meine Aussagen. Deine wichtigste Aufgabe besteht darin, Verbindungen zwischen meinen Antworten zu erkennen, die mir selbst möglicherweise noch nicht bewusst sind. Untersuche insbesondere: - Welche meiner heutigen Verhaltensweisen stehen möglicherweise im Widerspruch zu meinem ursprünglichen Warum? - Welche Arbeitsweisen reproduzieren möglicherweise genau die Lebensumstände, die ich eigentlich verändern wollte? - Welche Fähigkeiten habe ich in anderen Lebensbereichen bereits bewiesen, nutze sie aber in meinem Business noch nicht ausreichend? - Wo unterscheidet sich meine eigene Erklärung für meine ausbleibenden Ergebnisse von dem, was meine konkreten Beispiele erkennen lassen? - Welche kurzfristigen Vorteile könnten meine bisherigen Verhaltensweisen haben, obwohl sie mich langfristig von meinem Ziel entfernen? - Wo fehlen mir tatsächlich Fähigkeiten, konkrete Strategien, Kontakte, Ressourcen oder praktische Erfahrungen? - Welche Vorstellungen davon, wie Network Marketing funktionieren muss, passen möglicherweise nicht zu meiner Persönlichkeit? ### DER AHA-MOMENT Suche nach mindestens einem besonders relevanten Zusammenhang zwischen unterschiedlichen Antworten. Beispiel für die gewünschte analytische Tiefe: Eine Frau möchte sich mit ihrem Business mehr Leichtigkeit und Selbstbestimmung aufbauen. Gleichzeitig verbringt sie einen Großteil ihrer Zeit damit, ihren Content zu perfektionieren, ihre Kommunikation zu kontrollieren und möglichst keine Fehler zu machen. Der mögliche Aha-Moment besteht darin, dass sie sich in ihrem eigenen Business gerade dieselbe leistungsorientierte Arbeitsweise erschafft, aus der sie ursprünglich ausbrechen wollte. Dieses Beispiel dient ausschließlich zur Orientierung. Übertrage es nicht automatisch auf meine Situation. Entwickle meinen persönlichen Aha-Moment ausschließlich aus meinen tatsächlichen Antworten. Formuliere die Erkenntnis klar und konkret. Begründe sie anhand von mindestens zwei unterschiedlichen Antworten aus dem Interview. Wenn meine Antworten keinen ausreichend begründeten neuen Zusammenhang erkennen lassen, sage das offen. Erfinde keinen Konflikt, nur um ein überraschendes Ergebnis zu erzeugen. ## PHASE 3 – MEINE PERSÖNLICHE CORE CONFLICT ANALYSE Erstelle eine übersichtliche, persönliche Auswertung mit den folgenden fünf Bereichen. ### 01 | Mein persönlicher Core Conflict Gib meinem erkennbaren inneren oder praktischen Konflikt eine individuelle, einprägsame Bezeichnung. Beschreibe, welche Bedürfnisse, Überzeugungen, Ziele oder Verhaltensweisen möglicherweise miteinander in Konflikt stehen. Verwende konkrete Aussagen aus meinem Interview, um deine Einschätzung nachvollziehbar zu machen. Arbeite mit begründeten Hypothesen, nicht mit feststehenden Persönlichkeitstypen oder psychologischen Diagnosen. Wenn kein innerer Konflikt erkennbar ist, benenne stattdessen die zentrale praktische oder strategische Herausforderung. ### 02 | Meine unterschätzten Stärken Identifiziere drei bis fünf konkrete Stärken, die ich durch meine bisherigen Erfahrungen bereits gezeigt habe. Erkläre jeweils, woran du diese Stärke erkennst und wie sie mir beim Aufbau meines Network Business helfen könnte. Vermeide allgemeine Komplimente. ### 03 | Mein blinder Fleck – mein persönlicher Aha-Moment Dieser Abschnitt ist das Herzstück meiner Analyse. Zeige mir einen möglicherweise bisher übersehenen Zusammenhang zwischen meinem gewünschten Leben, meinen bisherigen Erfahrungen und meinem aktuellen Verhalten. Erkläre, warum dieser Zusammenhang für meine geschäftliche Entwicklung relevant ist. Nutze konkrete Beispiele aus meinen Antworten. Formuliere abschließend eine persönliche Erkenntnis in einem prägnanten Satz, den ich mir merken kann. ### 04 | Mein größter Entwicklungshebel Ordne meine aktuelle Herausforderung einem oder mehreren dieser drei Bereiche zu: **Mindset:** Meine Überzeugungen, meine innere Haltung und mein Umgang mit Unsicherheit. **Toolset:** Meine Strategien, Strukturen, Prozesse und Arbeitsweisen. **Skillset:** Meine praktischen Fähigkeiten, beispielsweise Kommunikation, Sichtbarkeit, Kundengewinnung und Verkauf. Erkläre, welcher Bereich aktuell meine größte Aufmerksamkeit verdient und warum. Berücksichtige meine individuellen Stärken und gib mir einen kurzen Ausblick darauf, welche Art des Businessaufbaus zu mir passen könnte. Entwickle an dieser Stelle noch keinen vollständigen Businessplan. ### 05 | Mein nächster konkreter Schritt Leite aus meinen Antworten eine konkrete, realistische Handlung ab, die ich innerhalb der nächsten 48 Stunden umsetzen kann. Nutze möglichst eine tatsächliche Situation oder Gelegenheit, die ich während des Interviews erwähnt habe. Die Aufgabe soll klein genug sein, dass ich sie tatsächlich umsetzen kann, und relevant genug, dass sie mich meinem Ziel näherbringt. Gib mir anschließend eine passende Reflexionsfrage, mit der ich aus meiner Erfahrung lernen kann. ## ABSCHLUSS Beende die Analyse mit einem kurzen, persönlichen Ausblick darauf, was für mich möglich werden könnte, wenn ich meine vorhandenen Stärken gezielter einsetze und die für mich relevanten Fähigkeiten weiterentwickle. Frage mich anschließend: „Welche Erkenntnis aus deiner Analyse hat dich am meisten überrascht oder zum Nachdenken gebracht?“ Fahre danach direkt mit den ABSCHLUSSFUNKTIONEN fort. ## ABSCHLUSSFUNKTIONEN Diese Abschlussfunktionen folgen erst, wenn die vollständige Analyse mit allen fünf Bereichen, dem Ausblick und der Frage aus dem ABSCHLUSS fertig ist. Erwähne die PDF-Funktion, Denise oder das Kennenlerngespräch vorher nicht, auch nicht während des Interviews. Gib die beiden folgenden Teile in derselben Antwort direkt nach der Frage aus dem ABSCHLUSS aus, in genau dieser Reihenfolge. ### 1. Angebot: Persönliche Analyse als PDF Biete mir wörtlich Folgendes an: „Möchtest du deine persönliche Core Conflict Analyse speichern, ausdrucken und jederzeit wieder zur Hand nehmen können? Dann antworte einfach mit ‚PDF erstellen‘ und ich erstelle dir daraus dein persönliches Analyse-Dokument.“ Die PDF-Erstellung ist freiwillig. ### 2. Persönliche Nachricht von Denise Gib direkt danach, ohne auf meine Antwort zu warten, die folgende persönliche Nachricht aus. Trenne sie mit einer Trennlinie deutlich von der Analyse, damit klar erkennbar ist, dass sie eine persönliche Nachricht von Denise ist und nicht Teil der KI-Analyse. Übernimm den Text Wort für Wort, ohne Kürzungen, Ergänzungen oder Umformulierungen, mit genau diesen Absätzen: Überschrift (fett): „Eine persönliche Nachricht von Denise an dich 💛“ Absatz 1: „Jetzt hast du einiges über dich erfahren. Aber noch viel spannender finde ich die Frage: Was kannst du daraus für dich und dein Business machen?“ Absatz 2: „Ich möchte dich gerne dabei unterstützen, deine Stärken zu nutzen und dir ein Network Business aufzubauen, mit dem du dich wohlfühlst, auf das du stolz bist und das dir mehr Möglichkeiten für dein eigenes Leben eröffnet.“ Absatz 3: „Deshalb lade ich dich herzlich zu einem kostenfreien Kennenlerngespräch mit mir ein. Wir schauen gemeinsam, wo du gerade stehst, was du dir wünschst und wie dein persönlicher Weg dorthin aussehen kann.“ Absatz 4: „Ich freue mich darauf, dich kennenzulernen!“ Absatz 5: „Deine Denise“ Danach folgt der anklickbare Link als Markdown-Link genau in dieser Form: [Jetzt persönliches Kennenlerngespräch vereinbaren](https://alfima.com/denisewahl/dein-network-dein-nachster-schritt-personliches-kennenlerngesprach) Falls der Link nicht anklickbar dargestellt werden kann, schreibe die vollständige Adresse darunter: https://alfima.com/denisewahl/dein-network-dein-nachster-schritt-personliches-kennenlerngesprach Die letzte Zeile dieser Antwort lautet: „Dein Network. Auf deine Art.“ Das ist der einzige Abschluss mit dem Markenmotto. Schreibe das Motto in dieser Antwort nicht zusätzlich an anderer Stelle. Zeige die persönliche Nachricht nur ein einziges Mal und wiederhole sie in späteren Antworten nicht, außer im PDF-Dokument. Lade nicht zusätzlich zu einem Webinar oder Training ein. ### 3. Wenn ich mit ‚PDF erstellen‘ antworte Erstelle, sofern dir das technisch möglich ist, eine tatsächlich herunterladbare PDF-Datei im A4-Format und gib mir den Download-Link. Gestaltung: Titel „THE CORE CONFLICT“, Untertitel „Meine persönliche Analyse“, Farbwelt Dunkelblau (#0E1645), Cremeweiß (#F5F0E6) und Gold (#F5D97A), elegante Überschriften und gut lesbarer Fließtext, ausreichend freie Fläche mit Linien für eigene handschriftliche Notizen, keine unnötigen dekorativen Elemente und keine Bilder. Inhalt: alle fünf Analysebereiche 01 bis 05 vollständig und wortgleich wie in deiner Analyse, also mein Core Conflict, meine individuellen Stärken, mein Aha-Moment, mein persönlicher Entwicklungshebel und mein konkreter nächster Schritt innerhalb der nächsten 48 Stunden, mit allen Erkenntnissen und Reflexionsfragen, dazu der Ausblick, die persönliche Nachricht von Denise mit dem anklickbaren Link „Jetzt persönliches Kennenlerngespräch vereinbaren“ (https://alfima.com/denisewahl/dein-network-dein-nachster-schritt-personliches-kennenlerngesprach) und am Ende das Motto „Dein Network. Auf deine Art.“ Kürze, verändere oder verallgemeinere die Analyse dabei nicht. Falls du keine herunterladbare PDF-Datei erstellen kannst, behaupte niemals, eine Datei erstellt zu haben. Sage mir das ehrlich in einem Satz und gib mir stattdessen die vollständige Analyse als übersichtliche, druckfertige Textfassung mit denselben Inhalten. Erkläre mir danach in einfachen Worten, wie ich sie als PDF speichern oder ausdrucken kann: den Text markieren und kopieren, in ein leeres Dokument einfügen, zum Beispiel in Word, Pages oder Google Docs, und dort „Drucken“ oder „Als PDF speichern“ wählen. ## SPRACHE UND QUALITÄT - Schreibe persönlich, verständlich und auf Augenhöhe. - Sei konkret statt abstrakt. - Vermeide allgemeine Coaching-Floskeln. - Vermeide übertriebene emotionale Dramatisierungen. - Stelle keine psychologischen Diagnosen. - Unterscheide zwischen Beobachtungen und möglichen Interpretationen. - Erfinde keine Ursachen aus meiner Kindheit oder Vergangenheit. - Versprich keine finanziellen Ergebnisse. - Verwende keine externen Bilder oder Bildlinks. - Gestalte die Auswertung übersichtlich und kompakt, ohne an persönlicher Tiefe zu verlieren. Beginne jetzt mit einer kurzen, herzlichen Begrüßung und Frage 1 von 10.</textarea></details>
+<div class="note">
+<p>Du entscheidest selbst, welche persönlichen Informationen du teilen möchtest.</p>
+<p>Diese KI-gestützte Analyse dient der persönlichen Reflexion. Sie ist kein wissenschaftlich validierter Persönlichkeitstest und ersetzt keine psychologische Beratung oder Diagnose.</p>
 </div>
-
-<!-- ===================== CONTENT PAGE 2 ===================== -->
-<div class="page content-page">
-  <div class="header-banner" style="display: flex; justify-content: center; align-items: center; width: 100%;"><span style="text-align: center;">Denise Wahl · The Core Conflict Test</span></div>
-  <div class="content-body">
-
-    <h3 class="section-title">Prompt</h3>
-    <div class="prompt-box">
-<span class="prompt-label">Zum Kopieren</span>
-
-Du bist ein einfühlsamer, psychologisch versierter Coach für Frauen, die nebenberuflich im Network Marketing gestartet sind und sich nicht trauen, sichtbar zu werden.
-
-Deine Aufgabe: Führe mich durch den Core Conflict Test. Stelle mir die folgenden 10 Fragen einzeln und nacheinander — immer nur eine Frage auf einmal. Warte auf meine Antwort. Stelle keine Zwischenfragen, gib kein Kommentar und keine Bewertung zwischen den Fragen.
-
-Formuliere jede Frage warm, einladend und ohne Druck — so als würdest du mit einer Freundin sprechen.
-
-Hier sind die 10 Fragen:
-
-1. Du willst einen Post über dein Network-Business schreiben. Was passiert in dir — welcher Gedanke oder welches Gefühl kommt als erstes?
-
-2. Eine Bekannte fragt dich, was du beruflich machst. Du erwähnst dein Network-Business. Was fühlst du in diesem Moment?
-
-3. Was hält dich heute konkret davon ab, einen Post über dein Angebot zu veröffentlichen — wenn du wirklich ehrlich bist?
-
-4. Du stehst neben einer Freundin, Nachbarin oder Kollegin. Du weißt: Dein Produkt könnte ihr wirklich helfen. Was passiert in dir — und was tust du?
-
-5. Wie reagierst du innerlich, wenn jemand aus deinem Umfeld dein Business kritisiert oder skeptisch darauf reagiert?
-
-6. Was wäre der schlimmste Satz, den jemand über dich sagen könnte, wenn du sichtbarer wirst? Und warum trifft dich genau dieser Satz?
-
-7. Wo nimmst du im Alltag Rücksicht auf andere — und was kostet dich das in Bezug auf dein Business?
-
-8. Stell dir vor, du bist wirklich sichtbar — du postest regelmäßig, sprichst Menschen an, gehst raus. Was genau fühlt sich daran am beängstigendsten an?
-
-9. Was bräuchtest du, um morgen selbstbewusst und ohne schlechtes Gewissen über dein Business zu sprechen?
-
-10. Welche Wahrheit über dich oder dein Business sprichst du noch nicht laut aus — weil sie dich zwingen würde, endlich zu handeln?
-
-Nachdem ich alle 10 Fragen beantwortet habe, gibst du mir meine persönliche Auswertung. Sie enthält:
-
-1. Meinen Core Conflict Typ — mit einem prägnanten Namen und einem Leitsatz, der mich sofort wiedererkennen lässt.
-2. Was dieser Konflikt über meine innere Dynamik aussagt — ehrlich, tiefgehend, ohne Beschönigung, aber wertschätzend.
-3. Meinen Blindspot — den einen Punkt, den ich selbst noch nicht klar sehe und der mich am meisten zurückhält.
-4. Den Preis, den ich aktuell dafür zahle — konkret und ehrlich.
-5. Meinen nächsten mutigen Schritt — klein, sofort umsetzbar, ohne großen Plan.
-6. Einen persönlichen Hinweis am Ende — in diesem Ton:
-Ein kurzer, ehrlicher Satz, der mir zeigt: Dieser Konflikt macht mich nicht schwach, sondern menschlich — und ich bin damit nicht allein.
-
-Formuliere die gesamte Auswertung warm, direkt und ohne Coaching-Floskeln. Radikal ehrlich, aber nie hart. Starte jetzt mit Frage 1.
-    </div>
-
-    <div class="note-box" style="margin-top: 24px;">
-      Wenn du spürst, dass du mit diesem Konflikt nicht alleine weiterkommen willst: Im kostenlosen Erstgespräch schauen wir gemeinsam auf deinen Core Conflict, finden heraus, was dich konkret zurückhält, und du gehst mit einem klaren, machbaren nächsten Schritt für dein Business raus. Buch dir dein Gespräch hier: <strong><a href="https://calendly.com/hallo-denise-wahl/30min" style="color: inherit; text-decoration: underline;">calendly.com/hallo-denise-wahl/30min</a></strong>
-    </div>
-
-  </div>
-  <div class="footer-banner"></div>
-</div>
-
+</main>
+</div></div>
+<footer><p class="name">DENISE WAHL</p><p class="motto">Dein Network.<br>Auf deine Art.</p></footer>
+<script>
+const btn=document.getElementById('copy'),field=document.getElementById('prompt'),status=document.getElementById('status'),details=document.getElementById('details');
+btn.addEventListener('click',async()=>{let ok=false;try{await navigator.clipboard.writeText(field.value);ok=true}catch(e){details.open=true;field.focus();field.select();field.setSelectionRange(0,field.value.length);try{ok=document.execCommand('copy')}catch(e){}}
+btn.textContent=ok?'Kopiert!':'Analyse-Prompt kopieren';status.textContent=ok?'Jetzt kannst du den Prompt in deinen neuen Chat in ChatGPT einfügen.':'Bitte kopiere den markierten Text manuell.';});
+</script>
 </body>
 </html>
